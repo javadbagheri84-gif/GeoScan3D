@@ -9,14 +9,14 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
       - name: Extract project ZIP
         run: |
-          ZIP_FILE=$(find . -maxdepth 1 -name '*.zip' | head -n 1)
-          unzip -o "$ZIP_FILE" -d .
+          unzip -o GeoScan3D_CloudBuild_fixed2.zip -d .
           mv GeoScan3D /tmp/GeoScan3D
 
       - name: Setup Java
