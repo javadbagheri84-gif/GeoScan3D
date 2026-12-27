@@ -149,3 +149,10 @@
 - شکل شماتیک QA سه‌بعدی: [FS02 — 3D fault surface topology QA](figures/FS02_fault_surface_topology_QA_3D.svg).
 - این موارد محتوای آموزشی/معیار پذیرش‌اند و وجود ابزار خودکار در نسخه اجرایی را اثبات نمی‌کنند.
 - مرحله بعد تولید پنل Allan/Juxtaposition و سپس مسیر GR→Vshale→SGR است.
+
+
+## پیشرفت تحلیل Allan/Juxtaposition
+- شکل FS03 ایجاد شد: [پنل شماتیک Juxtaposition/Allan](figures/FS03_fault_juxtaposition_allan.svg).
+- راهنمای گام‌به‌گام، تفسیر Sand–Sand/Sand–Shale/Shale–Shale، کنترل کیفیت و مرز استنتاج در [راهنمای گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md)، بخش ۱۲ اضافه شد.
+- این تحلیل هندسی-چینه‌ای است و seal یا leakage را به‌تنهایی اثبات نمی‌کند.
+- گام بعد: زنجیره GR→Vshale→SGR و ثبت روش/پارامترها.
