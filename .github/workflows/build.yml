@@ -68,6 +68,9 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra
+          fc-match "Noto Sans"
+          fc-match "Noto Sans Arabic"
+          fc-match "Noto Sans Mono"
 
       - name: Prepare two-volume source documents
         run: |
@@ -86,9 +89,16 @@ jobs:
       - name: Generate Word and PDF for both volumes
         run: |
           set -e
-          FONT='Noto Sans Arabic'
+          cat > build/guides/pdf-fonts.tex <<'TEX'
+          % Keep Latin/technical text in a Latin-capable family and Persian in an Arabic-script family.
+          \setmainfont{Noto Sans}
+          \newfontfamily\farsifont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Sans Arabic}
+          \newfontfamily\arabicfont[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Sans Arabic}
+          \setmonofont{Noto Sans Mono}
+          TEX
+          FONT='Noto Sans'
           pandoc build/guides/Volume1_Scientific_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.docx
-          pandoc build/guides/Volume1_Scientific_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans Arabic" -V monofont="Noto Sans Mono" -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.pdf
+          pandoc build/guides/Volume1_Scientific_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans" -V monofont="Noto Sans Mono" -H build/guides/pdf-fonts.tex -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.pdf
           pandoc build/guides/Volume2_Practical_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.docx
           pandoc build/guides/Volume2_Practical_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans Arabic" -V monofont="Noto Sans Mono" -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.pdf
           ls -lh docs/generated
@@ -98,25 +108,31 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/generated/*.docx docs/generated/*.pdf
-          if git diff --cached --quiet; then
-            echo "Generated documents are already current."
-          else
+          # Preserve this run's generated binaries outside the worktree. Never rebase
+          # binary DOCX/PDF commits against another generated-documents commit.
+          STAGE_DIR="$RUNNER_TEMP/generated-guides"
+          mkdir -p "$STAGE_DIR"
+          cp docs/generated/*.docx docs/generated/*.pdf "$STAGE_DIR/"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            mkdir -p docs/generated
+            cp "$STAGE_DIR"/* docs/generated/
+            git add docs/generated/*.docx docs/generated/*.pdf
+            if git diff --cached --quiet; then
+              echo "Generated documents are already current."
+              exit 0
+            fi
             git commit -m "docs: publish fault risk guide volumes in Word and PDF"
-            # Other workflows may update the development branch while documents are
-            # being generated. Rebase before pushing and retry transient push races.
-            for attempt in 1 2 3; do
-              git fetch origin "$GITHUB_REF_NAME"
-              git rebase "origin/$GITHUB_REF_NAME"
-              if git push origin "HEAD:$GITHUB_REF_NAME"; then
-                exit 0
-              fi
-              echo "Push race on attempt $attempt; retrying after fetching the branch."
-              sleep $((attempt * 2))
-            done
-            echo "Could not publish generated guides after three attempts."
-            exit 1
-          fi
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Published generated guides on attempt $attempt."
+              exit 0
+            fi
+            echo "Branch advanced during publish attempt $attempt; rebuilding commit on latest branch."
+            sleep $((attempt * 2))
+          done
+          echo "Could not publish generated guides after five fresh-base attempts."
+          exit 1
 
       - name: Upload guide files
         uses: actions/upload-artifact@v4
