@@ -39,9 +39,9 @@
 <text x="900" y="153" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#162b43">QC GATES</text>
 <g font-family="Arial,sans-serif" font-size="15" fill="#263b53">
  <circle cx="900" cy="195" r="7" fill="#159455"/><text x="918" y="201">CRS / units / datum</text>
- <circle cx="900" cy="240" r="7" fill="#159455"/><text x="918" y="246">Horizontal & vertical scale</text>
+ <circle cx="900" cy="240" r="7" fill="#159455"/><text x="918" y="246">Horizontal &amp; vertical scale</text>
  <circle cx="900" cy="285" r="7" fill="#159455"/><text x="918" y="291">Well–horizon–fault ties</text>
- <circle cx="900" cy="330" r="7" fill="#159455"/><text x="918" y="336">Horizon order & continuity</text>
+ <circle cx="900" cy="330" r="7" fill="#159455"/><text x="918" y="336">Horizon order &amp; continuity</text>
  <circle cx="900" cy="375" r="7" fill="#d97706"/><text x="918" y="381">Throw / cutoff consistency</text>
  <circle cx="900" cy="420" r="7" fill="#d97706"/><text x="918" y="426">Gaps, overlaps, duplicates</text>
  <circle cx="900" cy="465" r="7" fill="#d97706"/><text x="918" y="471">Uncertainty / fault tips</text>
