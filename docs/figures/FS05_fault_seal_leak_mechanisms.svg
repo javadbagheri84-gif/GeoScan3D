@@ -11,7 +11,7 @@
 <rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/>
 <rect x="28" y="150" width="150" height="32" fill="#8da9b7"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/><path d="M190 125Q204 150 215 174Q226 202 235 220" fill="none" stroke="#71808a" stroke-width="14" stroke-linecap="round"/>
 <path d="M70 90V130" stroke="#087e8b" stroke-width="3" marker-end="url(#flow)"/><path d="M275 105V140" stroke="#b42318" stroke-width="3" marker-end="url(#leak)"/>
-<text x="20" y="300" font-size="14" fill="#263b53">Source mudstone is dragged / sheared</text><text x="20" y="322" font-size="14" fill="#526579">Key test: smear continuity & thickness</text></g>
+<text x="20" y="300" font-size="14" fill="#263b53">Source mudstone is dragged / sheared</text><text x="20" y="322" font-size="14" fill="#526579">Key test: smear continuity &amp; thickness</text></g>
 <g transform="translate(495 120)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">2. GOUGE / CATACLASIS</text>
 <rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/>
 <path d="M185 90L225 240" stroke="#b08b5b" stroke-width="26" stroke-dasharray="3 7"/><g fill="#816c58"><circle cx="197" cy="112" r="5"/><circle cx="209" cy="148" r="4"/><circle cx="202" cy="185" r="6"/><circle cx="218" cy="215" r="4"/></g>
