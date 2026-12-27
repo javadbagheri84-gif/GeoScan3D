@@ -102,6 +102,9 @@ jobs:
           % Polyglossia also needs Arabic-script sans-serif bindings when the main sans font is Latin-only.
           \newfontfamily\arabicfontsf[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
           \newfontfamily\persianfontsf[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
+          % Monospace runs may also contain Persian/Arabic text; bind the script explicitly.
+          \newfontfamily\arabicfonttt[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\persianfonttt[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
           \setmonofont{Noto Sans Mono}
           TEX
           FONT='Noto Sans'
