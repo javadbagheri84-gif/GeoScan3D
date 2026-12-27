@@ -53,7 +53,7 @@ Q = \frac{k A}{\mu}\frac{\Delta P}{L}
 
 ## A4. ریزبافت سنگ گسل
 
-طبقه‌بندی و تفسیر سنگ‌های گسلی باید میان هسته گسل، زون آسیب و تغییرات مکانی بافت تمایز بگذارد؛ مرورهای Fault Seal بر ترکیب شواهد هندسی، سنگ‌شناسی و هیدرولیکی تأکید دارند (Yielding et al., 2020; Bonto et al., 2021).
+طبقه‌بندی و تفسیر سنگ‌های گسلی باید میان هسته گسل، زون آسیب و تغییرات مکانی بافت تمایز بگذارد؛ مرورهای Fault Seal بر ترکیب شواهد هندسی، سنگ‌شناسی و هیدرولیکی تأکید دارند (Yielding et al., 2020).
 ![A04 ریزبافت سنگ گسل](figures/A04_fault_rock_microstructures.svg)
 
 - **Fault gouge:** ماده خردشده و ریزدانه در هسته گسل؛ ممکن است غنی از رس باشد، اما ترکیب و رفتار آن باید اندازه‌گیری شود.
@@ -285,23 +285,20 @@ P_e=\frac{2(0.03)\cos(30^\circ)}{10^{-6}}
 
 ### الف) منابع فارسی
 - تاکر، موریس ای. (۱۳۹۳). *سنگ‌شناسی رسوبی*. ترجمه سیدرضا موسوی‌حرمی و اسدالله محبوبی، چاپ یازدهم، جهاد دانشگاهی واحد مشهد، ۴۹۳ ص. شابک: 978-964-324-060-8.
-- شرفی، محمود؛ موسوی، سیدرضا؛ محبوبی، اسدالله؛ و جعفرزاده، مهدی. (۱۳۹۷). پتروگرافی و ژئوشیمی ماسه‌سنگ‌های سازند جیرود در البرز مرکزی، کاربرد در تعیین خاستگاه و جایگاه زمین‌ساختی. *رسوب‌شناسی کاربردی*، پیاپی ۱۲، صص. ۱–۲۴. [رکورد فهرست نشریه](https://www.magiran.com/volume/150318).
 
-### منابع تصویری و فراداده‌ای
 - Joshuahicks. (2006). *Thin section of sandstone core as viewed through one of the USGS Core Research Center's microscopes*. Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Thin_section_of_sandstone_core_as_viewed_through_one_of_the_USGS_Core_Research_Center%27s_microscopes.jpg
 - Rygel, M. C. (2010). *Quartz-arenite.jpg*. Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Quartz-arenite.jpg
 - Rygel, M. C. (2010). *Lithic-arenite.jpg*. Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Lithic-arenite.jpg
-- Rygel, M. C. *Feldspathic-wacke.jpg*. Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Feldspathic-wacke.jpg
+- Rygel, M. C. (2010). *Feldspathic-wacke.jpg*. Wikimedia Commons, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Feldspathic-wacke.jpg
 - Page Quinton. *Clastics in Thin Section — PPL* and *XPL*. Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Clastics_in_Thin_Section_-_PPL.jpg ؛ https://commons.wikimedia.org/wiki/File:Clastics_in_Thin_Section_-_XPL.jpg
 - Irish Universities GeoLab. *S05 Sandstone — Arkose, Corrib Gas Field*. https://www.virtualmicroscope.org/content/s05-sandstone-arkose-corrib-gas-field. **فقط پیوند منبع درج شده؛ مجوز بازنشر تصویر تأیید نشده است.**
-- USGS. *3-D Reservoir Characterization, Sussex “B” sandstone*. https://pubs.usgs.gov/dds/dds-033/USGS_3D/ssx_txt/heterog.htm
+- USGS. (2000). *3-D Reservoir Characterization, Sussex “B” sandstone* (Digital Data Series DDS-033). https://pubs.usgs.gov/dds/dds-033/USGS_3D/ssx_txt/heterog.htm
 - USGS. (1998). *Open-File Report 98-210*, Figure 6. https://pubs.usgs.gov/of/1998/0210/report.pdf#page=25
-- Nova Scotia Department of Mines. *Memoir 6*, stratigraphic table (page 35). https://novascotia.ca/natr/meb/data/pubs/memoir06/Memoir06.pdf#page=35
-- University of New Brunswick. *Stratigraphic and temporal context of the Fundy rift basin*. https://journals.lib.unb.ca/ag/en/article/download/22070/27990?inline=1
+- Nova Scotia Department of Mines. *Memoir 6*, stratigraphic table (p. 35). https://novascotia.ca/natr/meb/data/pubs/memoir06/Memoir06.pdf#page=35
+- University of New Brunswick. *Stratigraphic and temporal context of the Fundy rift basin* (مقاله علمی؛ مشخصات نویسندگان/سال در نسخه فعلی سند کامل نشده و نیازمند راستی‌آزمایی کتاب‌شناختی است). https://journals.lib.unb.ca/ag/en/article/download/22070/27990?inline=1
 
 ### ب) منابع لاتین
-- Bear, J. (1972). *Dynamics of Fluids in Porous Media*. Elsevier.
-- Bonto, M., Welch, M. J., Lüthje, M., Andersen, S. I., Veshareh, M. J., Amour, F., Afrough, A., Mokhtari, R., Hajiabadi, M. R., Alizadeh, M. R., Larsen, C. N., & Nick, H. M. (2021). Challenges and enablers for large-scale CO₂ storage in chalk formations. *Earth-Science Reviews, 222*, 103826. https://doi.org/10.1016/j.earscirev.2021.103826
+- Bear, J. (1972). *Dynamics of Fluids in Porous Media*. Elsevier. ISBN 978-0-444-00082-3.
 - Bradford, S. A., & Leij, F. J. (1996). Predicting two- and three-fluid capillary pressure–saturation relationships of porous media with fractional wettability. *Water Resources Research, 32*(2), 251–259. https://doi.org/10.1029/95WR03239
-- Dullien, F. A. L. (1992). *Porous Media: Fluid Transport and Pore Structure* (2nd ed.). Academic Press.
+- Dullien, F. A. L. (1992). *Porous Media: Fluid Transport and Pore Structure* (2nd ed.). Academic Press. ISBN 978-0-12-223651-8.
 - Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. In S. Ogilvie, S. Dee, R. W. Wilson, & W. Bailey (Eds.), *Integrated Fault Seal Analysis* (Geological Society Special Publication 496). Geological Society of London. https://doi.org/10.1144/SP496-2020-1
