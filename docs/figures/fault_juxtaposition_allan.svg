@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+<title id="t">Fault juxtaposition and Allan diagram concept</title><desc id="d">Schematic fault offsets stratigraphic layers and juxtaposes sandstone against shale.</desc>
+<defs><pattern id="sand" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#f3d28b"/><circle cx="4" cy="5" r="1.5" fill="#9b7132"/><circle cx="13" cy="13" r="1.2" fill="#9b7132"/></pattern><pattern id="shale" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#9db8ce"/><path d="M0 4H14M0 11H14" stroke="#52758f" stroke-width="1.5"/></pattern></defs>
+<rect width="1200" height="680" fill="#fbfcfe"/><text x="600" y="48" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#20354a">FAULT JUXTAPOSITION — CONCEPTUAL SECTION</text>
+<path d="M90 180 L610 180 L860 100 L1110 100 L1110 250 L860 250 L610 330 L90 330Z" fill="url(#sand)" stroke="#765b30" stroke-width="2"/>
+<path d="M90 330 L610 330 L860 250 L1110 250 L1110 410 L860 410 L610 490 L90 490Z" fill="url(#shale)" stroke="#52758f" stroke-width="2"/>
+<path d="M90 490 L610 490 L860 410 L1110 410 L1110 570 L90 570Z" fill="url(#sand)" stroke="#765b30" stroke-width="2"/>
+<path d="M650 120 L810 590" stroke="#b53d36" stroke-width="9"/><path d="M632 120 L792 590" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/>
+<text x="250" y="255" font-family="Arial" font-size="24" fill="#49391e">Sandstone</text><text x="925" y="175" font-family="Arial" font-size="24" fill="#49391e">Sandstone</text><text x="245" y="420" font-family="Arial" font-size="24" fill="#23465e">Shale</text><text x="900" y="335" font-family="Arial" font-size="24" fill="#23465e">Shale</text>
+<text x="730" y="635" text-anchor="middle" font-family="Arial" font-size="20" fill="#a12f2a">Fault plane</text>
+<path d="M450 145 L450 205 M440 195 L450 207 L460 195" stroke="#243b53" stroke-width="3" fill="none"/><text x="450" y="125" text-anchor="middle" font-family="Arial" font-size="18" fill="#243b53">Throw / offset</text>
+<rect x="95" y="595" width="300" height="42" rx="8" fill="#eef3f8"/><text x="245" y="623" text-anchor="middle" font-family="Arial" font-size="17" fill="#334">Geometry only — not a seal prediction</text>
+</svg>
