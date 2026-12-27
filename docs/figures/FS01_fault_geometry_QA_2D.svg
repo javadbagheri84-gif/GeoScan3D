@@ -27,7 +27,7 @@
 <text x="310" y="316" font-family="Arial,sans-serif" font-size="16" fill="#1b6f9c">Well–horizon tie</text>
 <path d="M445 216V350 M435 216H455 M435 350H455" stroke="#263b53" stroke-width="3"/>
 <text x="325" y="255" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#263b53">Throw</text>
-<text x="325" y="277" font-family="Arial,sans-serif" font-size="14" fill="#526579">Measure in declared vertical datum</text>
+<text x="325" y="277" font-family="Arial,sans-serif" font-size="14" fill="#526579">Use declared vertical datum</text>
 <text x="70" y="212" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#6c5729">HORIZON H1</text>
 <text x="70" y="390" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#315c73">HORIZON H2</text>
 <text x="70" y="545" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#705344">HORIZON H3</text>
