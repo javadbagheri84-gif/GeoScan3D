@@ -84,6 +84,11 @@ v(S)=\frac{Var(E[Y\mid X_S])}{Var(Y)}
 ## 9. ارتباط با مرحله بعد
 گام بعد: ممیزی فنی همه شکل‌های SVG، از جمله FS06/FS07 و A01–A08، با XML parser و renderer؛ سپس اصلاح هر خطای واقعی و ثبت نتیجه. پس از آن بسته A پتروگرافی با معیارهای پذیرش بازبینی می‌شود.
 
-## منابع
+## منابع و مراجع
+
+### الف) منابع فارسی
+- در این یادداشت، مرجع فارسی تخصصیِ قابل اتکایی برای Shapley effects در ورودی‌های وابسته شناسایی نشد؛ بنابراین از افزودن منبع فارسی نامرتبط خودداری شده است.
+
+### ب) منابع لاتین
 - Song, E., Nelson, B.L. & Staum, J. (2016). *Shapley Effects for Global Sensitivity Analysis: Theory and Computation*. SIAM/ASA Journal on Uncertainty Quantification, 4(1), 1060–1083. https://doi.org/10.1137/15M1048070
 - Owen, A.B. & Prieur, C. (2017). *On Shapley Value for Measuring Importance of Dependent Inputs*. SIAM/ASA Journal on Uncertainty Quantification, 5(1), 986–1002. https://doi.org/10.1137/16M1097717
