@@ -289,7 +289,7 @@ P_e=\frac{2(0.03)\cos(30^\circ)}{10^{-6}}
 
 ### ب) منابع لاتین
 - Bear, J. (1972). *Dynamics of Fluids in Porous Media*. Elsevier.
-- Bonto, M., et al. (2021). Review of caprock and fault seal behaviour. *Earth-Science Reviews*. https://backend.orbit.dtu.dk/ws/portalfiles/portal/264095498/1_s2.0_S0012825221003275_main.pdf
+- Bonto, M., Welch, M. J., Lüthje, M., Andersen, S. I., Veshareh, M. J., Amour, F., Afrough, A., Mokhtari, R., Hajiabadi, M. R., Alizadeh, M. R., Larsen, C. N., & Nick, H. M. (2021). Challenges and enablers for large-scale CO₂ storage in chalk formations. *Earth-Science Reviews, 222*, 103826. https://doi.org/10.1016/j.earscirev.2021.103826
 - Bradford, S. A., & Leij, F. J. (1996). Predicting two- and three-fluid capillary pressure–saturation relationships of porous media with fractional wettability. *Water Resources Research, 32*(2), 251–259. https://doi.org/10.1029/95WR03239
 - Dullien, F. A. L. (1992). *Porous Media: Fluid Transport and Pore Structure* (2nd ed.). Academic Press.
-- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
+- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. In S. Ogilvie, S. Dee, R. W. Wilson, & W. Bailey (Eds.), *Integrated Fault Seal Analysis* (Geological Society Special Publication 496). Geological Society of London. https://doi.org/10.1144/SP496-2020-1
