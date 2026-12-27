@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="t d">
+<title id="t">تابع توزیع تجمعی تجربی SGR</title>
+<desc id="d">CDF تجربی SGR از ۲۰ هزار realization فرضی؛ نقاط نمایش‌داده‌شده نمونه‌های مرتب‌شده از تابع تجمعی هستند.</desc>
+<rect width="760" height="360" fill="white"/>
+<text x="380" y="30" text-anchor="middle" font-family="sans-serif" font-size="17">Illustrative empirical SGR CDF (N=20,000)</text>
+<g stroke="#ddd" stroke-width="1"><line x1="70" y1="70" x2="690" y2="70"/><line x1="70" y1="165" x2="690" y2="165"/><line x1="70" y1="270" x2="690" y2="270"/></g>
+<line x1="70" y1="70" x2="70" y2="270" stroke="#333"/><line x1="70" y1="270" x2="690" y2="270" stroke="#333"/>
+<polyline points="70.0,270.0 112.2,265.3 131.2,260.5 146.6,255.8 158.6,251.0 170.8,246.3 181.5,241.5 192.1,236.8 201.5,232.0 211.1,227.3 220.7,222.5 229.6,217.8 239.2,213.0 247.4,208.3 255.6,203.5 263.8,198.8 272.4,194.0 280.7,189.3 288.4,184.5 297.1,179.8 305.0,175.0 313.2,170.3 321.4,165.5 330.6,160.8 339.2,156.0 348.8,151.3 358.4,146.5 369.0,141.8 379.5,137.0 391.2,132.3 403.0,127.5 415.6,122.8 429.7,118.0 443.7,113.3 459.9,108.5 476.8,103.8 498.3,99.0 521.3,94.3 550.8,89.5 586.9,84.8 690.0,80.0" fill="none" stroke="#2478B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g font-family="sans-serif" font-size="12" fill="#222">
+<text x="380" y="330" text-anchor="middle">SGR (%)</text><text x="20" y="170" transform="rotate(-90 20 170)" text-anchor="middle">Cumulative fraction</text>
+<text x="58" y="274" text-anchor="end">0</text><text x="58" y="170" text-anchor="end">0.5</text><text x="58" y="74" text-anchor="end">1.0</text>
+<text x="70" y="290" text-anchor="middle">19.65</text><text x="380" y="290" text-anchor="middle">32.88</text><text x="690" y="290" text-anchor="middle">46.11</text>
+</g>
+<text x="380" y="350" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">Illustrative synthetic inputs — not a field probability</text>
+</svg>
