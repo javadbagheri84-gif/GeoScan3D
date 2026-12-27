@@ -7,7 +7,7 @@
 این بخش برای آن است که خواننده پیش از دیدن نقشه‌ها، نمودارها و اعداد بداند هر مرحله چه مسئله‌ای را حل می‌کند، چرا در ارزیابی Fault Seal اهمیت دارد، به چه داده‌ای متکی است و چه چیزی را نمی‌تواند اثبات کند. توضیحات زیر راهنمای روش‌شناختی عمومی‌اند؛ نتیجه، مقدار عددی، طبقه‌بندی و توصیه هر پروژه باید فقط از داده‌های همان پروژه استخراج شود.
 
 ### منطق زنجیره تحلیل در یک نگاه
-ارزیابی از «قابل اعتماد بودن داده و هندسه» آغاز می‌شود، به «تماس چینه‌ای و ویژگی سنگ گسل» می‌رسد، سپس «مقاومت موئینه در برابر فشار محرک» را می‌سنجد و در پایان عدم‌قطعیت تمام زنجیره را منتشر می‌کند (Yielding et al., 2020; Bonto et al., 2021). خطای مراحل پایه به مراحل بعد منتقل می‌شود؛ بنابراین هیچ خروجی نهایی بدون کنترل مراحل پیشین قابل اتکا نیست.
+ارزیابی از «قابل اعتماد بودن داده و هندسه» آغاز می‌شود، به «تماس چینه‌ای و ویژگی سنگ گسل» می‌رسد، سپس «مقاومت موئینه در برابر فشار محرک» را می‌سنجد و در پایان عدم‌قطعیت تمام زنجیره را منتشر می‌کند (Yielding et al., 2020). خطای مراحل پایه به مراحل بعد منتقل می‌شود؛ بنابراین هیچ خروجی نهایی بدون کنترل مراحل پیشین قابل اتکا نیست.
 
 ### چرا فصل پتروگرافی در ابتدای گزارش آمده است؟
 پتروگرافی یک فصل تزئینی یا مستقل از ارزیابی Fault Seal نیست؛ نقش آن فراهم‌کردن زمینه زمین‌شناسی برای انتخاب، کنترل و تفسیر ورودی‌های مراحل بعد است. ارتباط‌ها باید دقیق و بدون ادعای بیش از داده بیان شوند:
@@ -412,10 +412,9 @@ SGR(\%)=100\times\frac{\sum_i V_{sh,i}\,\Delta z_i}{T}
 
 نتیجه نهایی باید سازوکار غالب، شواهد مخالف، مسیرهای احتمالی bypass، محدوده مکانی اعتبار و سطح اطمینان را بیان کند. اگر فقط شاخص‌های غیرمستقیم موجودند، نتیجه باید «پتانسیل/سناریوی seal» نامیده شود، نه اثبات seal.
 
-### منابع منتخب برای این بخش
+### منابع پیشنهادی برای مطالعه بیشتر در این بخش
 - AAPG Wiki, *Faults: structural geology*: https://wiki.aapg.org/Faults%3A_structural_geology
 - Yielding et al./Geological Society, *Integrated Fault Seal Analysis: An Introduction*: https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
-- Bonto et al. (2021), *Earth-Science Reviews*, review of caprock and fault seal behaviour: https://backend.orbit.dtu.dk/ws/portalfiles/portal/264095498/1_s2.0_S0012825221003275_main.pdf
 - USGS, *Faults and fractures as seals or conduits in geologic storage*: https://pubs.usgs.gov/of/2009/1035/ofr2009-1035.pdf
 
 **محدودیت شکل FS05:** تمام شش پنل شماتیک مفهومی‌اند؛ ضخامت‌ها، پیوستگی، جهت جریان و نوع سنگ داده واقعی یا پیش‌بینی قطعی نیستند.
@@ -588,7 +587,7 @@ Monte Carlo روشی برای انتشار عدم‌قطعیت ورودی‌ها
 **مرز استنتاج:** Monte Carlo عدم‌قطعیت ورودی‌ها را انتشار می‌دهد؛ خطای مفهومی مدل، داده‌های سوگیرانه، سازوکار ناشناخته، شکستگی‌های ثبت‌نشده یا فرض‌های نادرست را خودبه‌خود اصلاح نمی‌کند. خروجی احتمالاتی تنها به اندازه کیفیت مدل، داده و تعریف رخداد قابل اتکاست.
 
 
-### منابع منتخب و مبنای روش‌شناختی فصل ۱۶
+### منابع پیشنهادی برای مطالعه بیشتر فصل ۱۶
 - Yielding et al. (2020), *Integrated Fault Seal Analysis: An Introduction*, Geological Society of London: https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction — چالش‌های کالیبراسیون و مدیریت عدم‌قطعیت در تلفیق Fault Seal.
 - Bretan & Yielding (2005), *Using Buoyancy Pressure Profiles to Assess Uncertainty in Fault Seal Calibration*: https://doi.org/10.1306/1060762H23167 — عدم‌قطعیت ورودی‌هایی مانند Vclay و معیار شکست آب‌بندی.
 - *Uncertainty Modelling in Fault Analysis* (2018), Petroleum Experts: https://www.petex.com/media/2716/2018-apr_uncertainty-modelling.pdf — انتشار عدم‌قطعیت cut-off و Vshale در سناریوهای SGR/SSF.
@@ -617,11 +616,12 @@ Monte Carlo روشی برای انتشار عدم‌قطعیت ورودی‌ها
 ## منابع و مراجع
 
 ### الف) منابع فارسی
-- موسوی، مهدی؛ فرهادی، علی؛ آذربخت، علیرضا؛ و زعفرانی، حمید. (۱۳۹۵). مطالعه تأثیر لحاظ عدم‌قطعیت‌های عمق رخدادها در نتایج تحلیل خطر لرزه‌ای احتمالاتی. *مجله مهندسی عمران شریف*، سال ۳۲، شماره ۲، صص. ۱۱۱–۱۱۸. [رکورد مقاله](https://www.magiran.com/paper/1603512). **دامنه استناد:** روش عمومی انتشار عدم‌قطعیت؛ نه معیار تخصصی Fault Seal.
+- منبع فارسی مستقلاً استفاده نشده است.
 
 ### ب) منابع لاتین
-- Bonto, M., et al. (2021). Challenges and enablers for large-scale CO₂ storage in chalk formations. *Earth-Science Reviews, 222*, 103826. https://doi.org/10.1016/j.earscirev.2021.103826
+- Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative Fault Seal Prediction. *AAPG Bulletin, 81*(6), 897–917. https://doi.org/10.1306/522B498D-1727-11D7-8645000102C1865D
 - Miocic, J. M., Johnson, G., & Bond, C. E. (2019). Uncertainty in fault seal parameters: implications for CO₂ column height retention and storage capacity in geological CO₂ storage projects. *Solid Earth, 10*(3), 951–967. https://doi.org/10.5194/se-10-951-2019
+- AAPG Wiki. (n.d.). Faults: structural geology. https://wiki.aapg.org/Faults%3A_structural_geology
 - Owen, A. B., & Prieur, C. (2017). On Shapley Value for Measuring Importance of Dependent Inputs. *SIAM/ASA Journal on Uncertainty Quantification, 5*(1), 986–1002. https://doi.org/10.1137/16M1097717
 - Song, E., Nelson, B. L., & Staum, J. (2016). Shapley Effects for Global Sensitivity Analysis: Theory and Computation. *SIAM/ASA Journal on Uncertainty Quantification, 4*(1), 1060–1083. https://doi.org/10.1137/15M1048070
 - Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
