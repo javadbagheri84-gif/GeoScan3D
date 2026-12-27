@@ -192,3 +192,7 @@ Fault Seal، مکانیک بازفعال‌شدن، ریسک عملیاتی و P
 
 ## ارزیابی سازوکارهای آب‌بندی و نشت
 پس از QA هندسه، Allan و SGR، سازوکارهای clay smear، shale gouge، cataclasis، cementation، capillary seal، damage-zone conduit و reactivation را طبق بخش ۱۴ [راهنمای گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) ارزیابی کنید. [شکل FS05](figures/FS05_fault_seal_leak_mechanisms.svg) مقایسه مفهومی را نشان می‌دهد. شواهد مستقیم، استنباط مدل‌محور و فرضیات باید در گزارش جدا باشند.
+
+
+## ارزیابی فشار موئینه
+پس از تعیین سازوکارهای محتمل، Pc و فشار محرک شناوری را طبق بخش ۱۵ [راهنمای گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) مقایسه کنید. [شکل FS06](figures/FS06_capillary_pressure_fault_seal.svg) شماتیک مفهومی Pc–Sw و رابطه Pe با فشار شناوری است. نوع آزمایش، جفت سیال، ترشوندگی، شرایط مخزن و عدم‌قطعیت باید ثبت شوند؛ MICP بدون تبدیل مستند معادل Pc آب–نفت/گاز نیست.
