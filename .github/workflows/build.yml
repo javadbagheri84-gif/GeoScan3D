@@ -1,19 +1,33 @@
-
-
-name: Build GeoScan3D APK
+name: Build GeoScan3D and publish fault-risk guides
 
 on:
   push:
-    branches: [main]
+    branches: [main, GeoScan-Development]
+    paths-ignore:
+      - 'docs/generated/**'
   workflow_dispatch:
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
+permissions:
+  contents: write
 
+jobs:
+  audit-and-build-apk:
+    name: Audit source archive and build APK
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Validate source archive
+        run: |
+          test -s GeoScan3D_Professional_Source_v1.2.0.zip
+          unzip -t GeoScan3D_Professional_Source_v1.2.0.zip
+          mkdir -p project
+          unzip -o GeoScan3D_Professional_Source_v1.2.0.zip -d project
+          echo "Archive file inventory:"
+          find project -maxdepth 4 -type f | sort | head -300
+          echo "Gradle project roots:"
+          find project -name settings.gradle.kts -o -name settings.gradle
 
       - name: Setup Java
         uses: actions/setup-java@v4
@@ -26,19 +40,73 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Extract project
-        run: |
-          unzip -o GeoScan3D_Professional_Source_v1.2.0.zip -d project
-          find project -name settings.gradle.kts
-
       - name: Build APK
         run: |
-          PROJECT_DIR=$(dirname "$(find project -name settings.gradle.kts -type f | head -n 1)")
-          gradle -p "$PROJECT_DIR" assembleDebug
+          PROJECT_DIR=$(dirname "$(find project -name settings.gradle.kts -o -name settings.gradle | head -n 1)")
+          test -n "$PROJECT_DIR"
+          gradle -p "$PROJECT_DIR" assembleDebug --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: GeoScan3D-APK
+          name: GeoScan3D-APK-${{ github.ref_name }}
           path: project/**/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+          retention-days: 30
+
+  publish-guides:
+    name: Generate and publish Persian Word and PDF guides
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install document toolchain and Persian fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra
+
+      - name: Prepare two-volume source documents
+        run: |
+          mkdir -p docs/generated build/guides
+          cp docs/GEOSCAN3D_GEOLOGY_TECTONICS_SCIENTIFIC_GUIDE_FA.md build/guides/Volume1_Scientific_FA.md
+          {
+            printf '# جلد دوم: راهنمای نرم‌افزار و آموزش عملی GeoScan3D — تحلیل ریسک گسل\n\n'
+            printf '> نسخه آموزشی تجمیعی؛ وضعیت قابلیت‌های نرم‌افزاری باید با سورس و آزمون اجرایی تأیید شود.\n\n'
+            cat docs/GEOSCAN3D_TECTONICS_WORKFLOW_GUIDE_FA.md
+            printf '\n\n---\n\n# پیوست فنی جامع تحلیل ریسک گسل\n\n'
+            cat docs/GEOSCAN3D_FAULT_RISK_GUIDE_FA.md
+            printf '\n\n---\n\n# پیوست دامنه، معماری و معیارهای پذیرش\n\n'
+            cat docs/TECTONICS_FAULT_RISK_REQUIREMENTS_FA.md
+          } > build/guides/Volume2_Practical_FA.md
+
+      - name: Generate Word and PDF for both volumes
+        run: |
+          set -e
+          FONT='Noto Naskh Arabic'
+          pandoc build/guides/Volume1_Scientific_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.docx
+          pandoc build/guides/Volume1_Scientific_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans Arabic" -V monofont="Noto Sans Mono" -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.pdf
+          pandoc build/guides/Volume2_Practical_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.docx
+          pandoc build/guides/Volume2_Practical_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans Arabic" -V monofont="Noto Sans Mono" -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.pdf
+          ls -lh docs/generated
+
+      - name: Publish generated documents to development branch
+        if: github.ref_name == 'GeoScan-Development'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/generated/*.docx docs/generated/*.pdf
+          if git diff --cached --quiet; then
+            echo "Generated documents are already current."
+          else
+            git commit -m "docs: publish fault risk guide volumes in Word and PDF"
+            git push
+          fi
+
+      - name: Upload guide files
+        uses: actions/upload-artifact@v4
+        with:
+          name: GeoScan3D-Fault-Risk-Guides-${{ github.ref_name }}
+          path: docs/generated/*
+          if-no-files-found: error
+          retention-days: 90
