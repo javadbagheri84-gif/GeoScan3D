@@ -172,3 +172,8 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - [مثال عددی آموزشی و بازتولیدپذیر](GEOSCAN3D_FAULT_SEAL_MONTE_CARLO_EXAMPLE_FA.md): ۲۰٬۰۰۰ realization، seed ثابت، copula گاوسی، محاسبه مشتق‌شده Vshale/SGR و مقایسه مستقل Pe/Pb.
 - وضعیت: محاسبه Python اجرا و اعداد گزارش شده‌اند؛ ورودی‌ها کاملاً فرضی‌اند. این سند احتمال seal/leak یا قابلیت نرم‌افزاری را ادعا نمی‌کند.
 - موارد باز: histogram/CDF، آزمون همگرایی، تحلیل حساسیت مناسب ورودی‌های وابسته و کنترل XML/render شکل‌ها.
+
+
+### نمودارهای Monte Carlo Fault Seal
+- [FS08 — هیستوگرام SGR](figures/FS08_SGR_histogram.svg) و [FS09 — CDF تجربی SGR](figures/FS09_SGR_empirical_CDF.svg).
+- وضعیت: از ۲۰٬۰۰۰ realization فرضی تولید شدند؛ XML و رندر SVG این دو فایل کنترل شد. این نمودارها توزیع سناریوهای فرضی‌اند، نه احتمال seal.
