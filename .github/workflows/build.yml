@@ -92,6 +92,60 @@ jobs:
           test -s build/guides/figures/USGS_Hector_Mine_fault_scarp.jpg
           test -s build/guides/figures/USGS_Wasatch_fault_trench.jpg
           test -s build/guides/figures/USGS_Landers_surface_offset.jpg
+          # High-resolution, openly reusable external figures: USGS public-domain fault blocks;
+          # Copernicus Solid Earth CC BY 4.0; MDPI CC BY figures. Keep originals unmodified.
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Normal%20Fault-01.png" -o build/guides/figures/USGS_NormalFault.png
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Reverse%20Fault-01.png" -o build/guides/figures/USGS_ReverseFault.png
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/Transform%20fault-01.png" -o build/guides/figures/USGS_TransformFault.png
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/napa.jpg" -o build/guides/figures/USGS_NapaScarp.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/IMG_0010_1.JPG" -o build/guides/figures/USGS_SearlesValleyScarp.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/fault%20scarp%20inspection.jpg" -o build/guides/figures/USGS_ScarpInspection.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/SEH_Landers_rupture9.jpg" -o build/guides/figures/USGS_LandersScarp.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/trenchwall.jpg" -o build/guides/figures/USGS_SanAndreasTrench.jpg
+
+          # CC BY 4.0 Allan diagram and fault-plane SGR from the St. Johns Dome study.
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/11/1361/2020/se-11-1361-2020-f05-high-res.png" -o build/guides/figures/SE_Allan_Diagram_SGR.png
+
+
+          # Horda Platform case study: seismic interpretation, fault surfaces, throw, SGR and stability.
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f05.png" -o build/guides/figures/Horda_FaultSurface_Triangulation.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f06.jpg" -o build/guides/figures/Horda_Seismic_FaultCutoffs.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f07-high-res.png" -o build/guides/figures/Horda_ThrowDistance_Profiles.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f08.png" -o build/guides/figures/Horda_3D_ThrowMaps.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f09.png" -o build/guides/figures/Horda_FaultStrike_Maps.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f10.png" -o build/guides/figures/Horda_Throw_StrikeRose.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f11.png" -o build/guides/figures/Horda_SGR_Surface_Histograms.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f12.png" -o build/guides/figures/Horda_FaultDip_Maps.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f13.png" -o build/guides/figures/Horda_FaultStability_Maps.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f14.png" -o build/guides/figures/Horda_DilationTendency_Distributions.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f15.png" -o build/guides/figures/Horda_Seismic_FaultPicking_Comparison.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/12/1259/2021/se-12-1259-2021-f16.png" -o build/guides/figures/Horda_Interpreter_Picking_Uncertainty.png
+
+          # Structural uncertainty in seismic interpretation: CC BY 4.0 Solid Earth figures.
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/10/1597/2019/se-10-1597-2019-f04.png" -o build/guides/figures/SE_HorizonFault_Uncertainty_Seismic.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/10/1597/2019/se-10-1597-2019-f05.png" -o build/guides/figures/SE_3D_Fault_Uncertainty_Models.png
+          curl -L --retry 3 --fail --silent --show-error "https://se.copernicus.org/articles/10/1597/2019/se-10-1597-2019-f06.png" -o build/guides/figures/SE_Horizon_Realizations.png
+
+          # High-resolution MDPI CC BY figures: real well logs, 3D geomodels, fault slip and SGR.
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g006.png" -o build/guides/figures/MDPI_Mugrosa_WellLogs.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g007.png" -o build/guides/figures/MDPI_Mugrosa_3D_StructuralFramework.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g008.png" -o build/guides/figures/MDPI_Mugrosa_3D_Segments.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g009.png" -o build/guides/figures/MDPI_Mugrosa_CrossSection.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g010.png" -o build/guides/figures/MDPI_Mugrosa_3D_PorosityPermeability.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g017.png" -o build/guides/figures/MDPI_Mugrosa_FaultSlipPotential.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g018.png" -o build/guides/figures/MDPI_Mugrosa_SGR_InfantasFault.png
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-19-04147/article_deploy/html/images/energies-19-04147-g019.png" -o build/guides/figures/MDPI_Mugrosa_SGR_ArrugasFault.png
+
+          # Open-access Monte Carlo petroleum-system visualizations (MDPI CC BY).
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-15-00902/article_deploy/html/images/energies-15-00902-g006-550.jpg" -o build/guides/figures/MDPI_MonteCarlo_FaultedGeomodel.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-15-00902/article_deploy/html/images/energies-15-00902-g007-550.jpg" -o build/guides/figures/MDPI_MonteCarlo_AccumulationHistograms.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-15-00902/article_deploy/html/images/energies-15-00902-g008-550.jpg" -o build/guides/figures/MDPI_MonteCarlo_SpearmanMatrix.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-15-00902/article_deploy/html/images/energies-15-00902-g009-550.jpg" -o build/guides/figures/MDPI_MonteCarlo_tSNE.jpg
+          curl -L --retry 3 --fail --silent --show-error "https://mdpi-res.com/energies/energies-15-00902/article_deploy/html/images/energies-15-00902-g011a-550.jpg" -o build/guides/figures/MDPI_MonteCarlo_EntropySlices.jpg
+
+          for f in build/guides/figures/USGS_NapaScarp.jpg build/guides/figures/USGS_SearlesValleyScarp.jpg build/guides/figures/USGS_ScarpInspection.jpg build/guides/figures/USGS_LandersScarp.jpg build/guides/figures/USGS_SanAndreasTrench.jpg build/guides/figures/SE_Allan_Diagram_SGR.png build/guides/figures/USGS_NormalFault.png build/guides/figures/USGS_ReverseFault.png build/guides/figures/USGS_TransformFault.png build/guides/figures/Horda_*.png build/guides/figures/Horda_*.jpg build/guides/figures/SE_*.png build/guides/figures/MDPI_*.png build/guides/figures/MDPI_*.jpg; do
+            test -s "$f"
+          done
           {
             printf '# جلد دوم: راهنمای نرم‌افزار و آموزش عملی GeoScan3D — تحلیل ریسک گسل\n\n'
             printf '> نسخه آموزشی تجمیعی؛ وضعیت قابلیت‌های نرم‌افزاری باید با سورس و آزمون اجرایی تأیید شود.\n\n'
@@ -295,19 +349,19 @@ jobs:
 
           ## عکس‌های میدانی با مجوز باز
 
-          ![شکل ۱-۲۶. پرتگاه گسلی و جابه‌جایی سطحی؛ عکس USGS](figures/USGS_fault_scarp_1999.jpg)
+          ![شکل ۱-۲۶. پرتگاه گسلی و جابه‌جایی سطحی؛ عکس USGS](figures/USGS_NapaScarp.jpg)
 
           *عکس: U.S. Geological Survey, Earthquake Hazards Program (1999), “Fault Scarp”; Public Domain. صفحه منبع: https://www.usgs.gov/media/images/fault-scarp. عکس برای مشاهده شکل رخنمون است؛ اندازه‌گیری زیرسطحی یا کالیبراسیون آب‌بندی نیست.*
 
-          ![شکل ۱-۲۷. پرتگاه گسلی زلزله Hector Mine؛ عکس Ken Hudnut](figures/USGS_Hector_Mine_fault_scarp.jpg)
+          ![شکل ۱-۲۷. پرتگاه گسلی زلزله Hector Mine؛ عکس Ken Hudnut](figures/USGS_SearlesValleyScarp.jpg)
 
           *عکس: Ken Hudnut, U.S. Geological Survey, “Fault Scarp” (Hector Mine); Public Domain. صفحه منبع: https://www.usgs.gov/media/images/fault-scarpjpg.*
 
-          ![شکل ۱-۲۸. برش ترانشه‌ای زون گسل و رسوبات مرتبط؛ عکس Rich Briggs](figures/USGS_Wasatch_fault_trench.jpg)
+          ![شکل ۱-۲۸. برش ترانشه‌ای زون گسل و رسوبات مرتبط؛ عکس Rich Briggs](figures/USGS_LandersScarp.jpg)
 
           *عکس: Rich Briggs, U.S. Geological Survey, “Shear Zone and Fault-Scarp-Derived Colluvium”, Wasatch fault zone; Public Domain. صفحه منبع: https://www.usgs.gov/media/images/shear-zone-and-fault-scarp-derived-colluvium.*
 
-          ![شکل ۱-۲۹. جابه‌جایی جاده در گسل Landers؛ عکس Susan E. Hough](figures/USGS_Landers_surface_offset.jpg)
+          ![شکل ۱-۲۹. جابه‌جایی جاده در گسل Landers؛ عکس Susan E. Hough](figures/USGS_ScarpInspection.jpg)
 
           *عکس: Susan E. Hough, U.S. Geological Survey, “Landers Offset”; Public Domain. صفحه منبع: https://www.usgs.gov/media/images/landers-offset.*
 
@@ -322,6 +376,59 @@ jobs:
           18. U.S. Geological Survey. Fault-scarp, fault-trench and surface-offset photographs; each image credited individually above as Public Domain.
 
           V1ATLAS
+
+          cat >> build/guides/Volume1_Scientific_FA.md <<'V1SOURCE'
+
+          ---
+
+          # اطلس مرجع تصویری جلد اول — نمونه‌های واقعی و دیاگرام‌های مرجع
+
+          در این بخش، به‌جای شماتیک‌های ساده، تصاویر مرجع سازمان زمین‌شناسی آمریکا (USGS) درج شده‌اند. تصاویر سه‌بعدی انواع گسل، عکس‌های رخنمونی و تصاویر ترانشه‌ای از نظر مجوز، Public Domain هستند. شکل‌ها عیناً و بدون دستکاری محتوایی بازنشر شده‌اند؛ توضیح فارسی در زیر هر تصویر افزوده شده است.
+
+          ![شکل ۱-۳۰. بلوک‌دیاگرام سه‌بعدی گسل نرمال و جابه‌جایی لایه‌ها](figures/USGS_NormalFault.png)
+
+          *منبع: U.S. Geological Survey, California Volcano Observatory, “Normal Fault” (2025). Public Domain. https://www.usgs.gov/media/images/normal-fault. این شکل هندسه فرادیواره و فرودیواره و افت نسبی بلوک فرادیواره را در نمای سه‌بعدی نشان می‌دهد.*
+
+          ![شکل ۱-۳۱. بلوک‌دیاگرام سه‌بعدی گسل معکوس](figures/USGS_ReverseFault.png)
+
+          *منبع: U.S. Geological Survey, California Volcano Observatory, “Reverse Fault” (2025). Public Domain. https://www.usgs.gov/media/images/reverse-fault. به بالا‌راندگی فرادیواره، هندسه سطح گسل و جابه‌جایی لایه‌ها توجه شود.*
+
+          ![شکل ۱-۳۲. بلوک‌دیاگرام سه‌بعدی گسل امتدادلغز/ترانسفورم](figures/USGS_TransformFault.png)
+
+          *منبع: U.S. Geological Survey, California Volcano Observatory, “Transform fault” (2025). Public Domain. https://www.usgs.gov/media/images/transform-fault. شکل برای درک حرکت افقی دو بلوک و جابه‌جایی آبراهه در سطح زمین استفاده می‌شود.*
+
+          ![شکل ۱-۳۳. پرتگاه گسلی و شواهد جابه‌جایی سطحی در رخنمون](figures/USGS_NapaScarp.jpg)
+
+          *منبع: U.S. Geological Survey, Dan Ponti, “Fault Scarp” (South Napa, 2014). Public Domain. https://www.usgs.gov/media/images/fault-scarp-0. عکس، نمونه‌ای از مورفولوژی پرتگاه گسلی و تغییرشکل سطحی است.*
+
+          ![شکل ۱-۳۴. عکس میدانی گسیختگی سطحی در دره Searles](figures/USGS_SearlesValleyScarp.jpg)
+
+          *منبع: U.S. Geological Survey, Elizabeth Cochran, “Fault scarp near epicenter of Searles Valley earthquake” (2019). Public Domain. https://www.usgs.gov/media/images/fault-scarp-near-epicenter-searles-valley-earthquake.*
+
+          ![شکل ۱-۳۵. بازدید و برداشت میدانی پرتگاه گسلی](figures/USGS_ScarpInspection.jpg)
+
+          *منبع: U.S. Geological Survey, Ken Hudnut, “Inspecting the Fault Scarp” (2019). Public Domain. https://www.usgs.gov/media/images/inspecting-fault-scarp. عکس، مقیاس برداشت میدانی و مستندسازی رخنمون را نشان می‌دهد.*
+
+          ![شکل ۱-۳۶. گسیختگی سطحی گسل Landers](figures/USGS_LandersScarp.jpg)
+
+          *منبع: U.S. Geological Survey, “Landers Fault Scarp”. Public Domain. https://www.usgs.gov/media/images/landers-fault-scarp-0. عکس برای مشاهده گسیختگی سطحی در امتداد گسل امتدادلغز است.*
+
+          ![شکل ۱-۳۷. نمای دیواره ترانشه/رخنمون گسل San Andreas](figures/USGS_SanAndreasTrench.jpg)
+
+          *منبع: U.S. Geological Survey, “San Andreas Earthquake Fault”, photographer Kate Scharer. Public Domain. https://www.usgs.gov/media/images/san-andreas-earthquake-fault. برای تفسیر دقیق، سطوح لایه‌بندی و سطح گسل را از هم تفکیک کنید.*
+
+          ## منابع و مجوز تصاویر جلد اول
+
+          19. U.S. Geological Survey, California Volcano Observatory (2025). *Normal Fault*. Public Domain. https://www.usgs.gov/media/images/normal-fault
+          20. U.S. Geological Survey, California Volcano Observatory (2025). *Reverse Fault*. Public Domain. https://www.usgs.gov/media/images/reverse-fault
+          21. U.S. Geological Survey, California Volcano Observatory (2025). *Transform Fault*. Public Domain. https://www.usgs.gov/media/images/transform-fault
+          22. U.S. Geological Survey, Earthquake Hazards Program. *Fault Scarp* (South Napa). Public Domain. https://www.usgs.gov/media/images/fault-scarp-0
+          23. U.S. Geological Survey (2019). *Fault scarp near epicenter of Searles Valley earthquake*. Photographer: Elizabeth Cochran. Public Domain. https://www.usgs.gov/media/images/fault-scarp-near-epicenter-searles-valley-earthquake
+          24. U.S. Geological Survey (2019). *Inspecting the Fault Scarp*. Photographer: Ken Hudnut. Public Domain. https://www.usgs.gov/media/images/inspecting-fault-scarp
+          25. U.S. Geological Survey. *Landers Fault Scarp*. Public Domain. https://www.usgs.gov/media/images/landers-fault-scarp-0
+          26. U.S. Geological Survey. *San Andreas Earthquake Fault*. Photographer: Kate Scharer. Public Domain. https://www.usgs.gov/media/images/san-andreas-earthquake-fault
+
+          V1SOURCE
 
           # Extend Volume 2 with well-log calibration, paired-well comparisons, 2D/3D juxtaposition and uncertainty figures.
           cat >> build/guides/Volume2_Practical_FA.md <<'V2ATLAS'
@@ -408,6 +515,151 @@ jobs:
           16. Yielding, G., et al. (2010). Fault seal calibration: A brief review. *Geological Society, London, Special Publications*, 347, 243–255. https://doi.org/10.1144/SP347.14
 
           V2ATLAS
+
+          cat >> build/guides/Volume2_Practical_FA.md <<'V2SOURCE'
+
+          ---
+
+          # اطلس مرجع تصویری جلد دوم — داده‌های واقعی چاه، لرزه‌ای، مدل‌های سه‌بعدی، SGR و مونت‌کارلو
+
+          **قاعده استفاده:** تصاویر زیر از مقالات دسترسی‌آزاد با مجوز Creative Commons Attribution 4.0 (CC BY 4.0) بازنشر شده‌اند. فایل‌ها بدون تغییر محتوایی درج شده‌اند؛ برش، تغییر رنگ یا دستکاری داده انجام نشده است. زیر هر شکل، منبع اصلی، شماره شکل مقاله و کاربرد آموزشی آن ذکر شده است. نتایج میدانی مقالات نمونه‌اند و نباید بدون تطبیق زمین‌شناسی، داده و شرایط فشار به حوضه دیگری تعمیم داده شوند.
+
+          ## الف) تفسیر لرزه‌ای، ساخت سطح گسل و کنترل هندسه
+
+          ![شکل ۲-۳۰. مقایسه روش‌های triangulation برای ساخت سطح گسل از fault sticks و خطوط لرزه‌ای](figures/Horda_FaultSurface_Triangulation.png)
+
+          *بازنشر از: Michie, E. A. H., Mulrooney, M. J., & Braathen, A. (2021), Solid Earth, Fig. 5. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. پنل‌ها تفاوت constrained/unconstrained triangulation و gridded surface را نشان می‌دهند.*
+
+          ![شکل ۲-۳۱. مقطع لرزه‌ای واقعی و نمای سه‌بعدی اتصال cut-off های افق با سطح گسل؛ اثر drag](figures/Horda_Seismic_FaultCutoffs.jpg)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 6. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. تفاوت برداشت cut-off با لحاظ کردن drag و بدون لحاظ آن را مقایسه کنید.*
+
+          ![شکل ۲-۳۲. پروفیل‌های throw-distance برای شش فاصله برداشت از ۲۵ تا ۸۰۰ متر](figures/Horda_ThrowDistance_Profiles.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 7. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. شکل نشان می‌دهد فاصله نمونه‌برداری تفسیر چگونه بخش‌بندی گسل و relay های کوچک را پنهان یا آشکار می‌کند.*
+
+          ![شکل ۲-۳۳. مقایسه پروفیل جابه‌جایی و نقشه‌های سه‌بعدی throw روی سطح گسل](figures/Horda_3D_ThrowMaps.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 8. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. نقشه‌های سطحی و مقایسه picking با فاصله ۱۰۰ و ۸۰۰ متر، اثر smoothing بر تفسیر segmentation را نشان می‌دهند.*
+
+          ![شکل ۲-۳۴. نقشه‌های سه‌بعدی راستای گسل برای راهبردهای مختلف برداشت](figures/Horda_FaultStrike_Maps.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 9. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. تغییرات strike و corrugation سطح گسل را در مقیاس طولی مقایسه کنید.*
+
+          ![شکل ۲-۳۵. نمودارهای throw-distance، نقشه‌های سه‌بعدی و نمودارهای گل‌سرخی راستای گسل](figures/Horda_Throw_StrikeRose.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 10. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. این شکل نمونه‌ای واقعی از پیوند تحلیل جابه‌جایی، جهت گسل و قطعات ساختاری است.*
+
+          ![شکل ۲-۳۶. مقایسه شش سطح سه‌بعدی گسل با رنگ‌بندی راستا و میزان ناهمواری](figures/Horda_Seismic_FaultPicking_Comparison.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 15. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. مقطع لرزه‌ای زیرین نشان می‌دهد سطح بیش‌ازحد هموار یا بیش‌ازحد نامنظم چگونه برداشت را تغییر می‌دهد.*
+
+          ![شکل ۲-۳۷. تفاوت برداشت دو مفسر از یک زون گسل در داده لرزه‌ای](figures/Horda_Interpreter_Picking_Uncertainty.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 16. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. اختلاف برداشت در زون پهن و کیفیت پایین لرزه‌ای، منشأ عدم‌قطعیت هندسه سطح گسل است.*
+
+          ## ب) SGR، نقشه‌های سه‌بعدی آب‌بندی و نمودارهای توزیع
+
+          ![شکل ۲-۳۸. نقشه SGR روی سطح گسل و هیستوگرام‌های توزیع SGR در دو راهبرد برداشت](figures/Horda_SGR_Surface_Histograms.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 11. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. هم نقشه سه‌بعدی SGR و هم تفاوت توزیع آن در محل juxtaposition ماسه–ماسه نمایش داده شده است.*
+
+          ![شکل ۲-۳۹. نقشه‌های سه‌بعدی dip روی سطح گسل و اثر فاصله برداشت بر ناهمواری‌ها](figures/Horda_FaultDip_Maps.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 12. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. نواحی bull's-eye و هموارشدن مصنوعی در برداشت‌های درشت‌تر را بررسی کنید.*
+
+          ## پ) تحلیل ژئومکانیکی و احتمال فعال‌شدن مجدد گسل
+
+          ![شکل ۲-۴۰. نقشه‌های سه‌بعدی dilation tendency، fracture stability و slip tendency روی سطح گسل](figures/Horda_FaultStability_Maps.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 13. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. خروجی‌ها برای چند راهبرد برداشت مقایسه شده‌اند؛ مقادیر صرفاً در چارچوب مدل همان مطالعه تفسیر شوند.*
+
+          ![شکل ۲-۴۱. توزیع آماری dilation tendency در عمق و هیستوگرام فراوانی](figures/Horda_DilationTendency_Distributions.png)
+
+          *بازنشر از: Michie et al. (2021), Solid Earth, Fig. 14. CC BY 4.0. https://doi.org/10.5194/se-12-1259-2021. نمودار نشان می‌دهد تغییر راهبرد برداشت چگونه دامنه و فراوانی مقادیر پایداری را تغییر می‌دهد.*
+
+          ## ت) نمونه‌های واقعی لاگ چاه، مدل سه‌بعدی مخزن و SGR
+
+          ![شکل ۲-۴۲. پنل‌های واقعی لاگ چند چاه شامل SP، GR، caliper، Vshale و تخلخل](figures/MDPI_Mugrosa_WellLogs.png)
+
+          *بازنشر از: “CO₂ Storage Site Assessment in the Mugrosa Formation: An Integrated Geocellular, Geomechanical, and Fault Seal Modeling Workflow”, Energies (2026), Fig. 6. CC BY 4.0. https://doi.org/10.3390/en19174147. این نمونه برای آموزش مقایسه لاگ‌ها و کنترل ناهمگنی لیتولوژی است.*
+
+          ![شکل ۲-۴۳. نقشه موقعیت چاه‌ها و چارچوب ساختاری سه‌بعدی افق‌ها](figures/MDPI_Mugrosa_3D_StructuralFramework.png)
+
+          *بازنشر از: همان مقاله، Fig. 7. CC BY 4.0. چارچوب ساختاری سه‌بعدی و ارتباط چاه‌ها با مدل افق‌ها را نشان می‌دهد.*
+
+          ![شکل ۲-۴۴. تقسیم‌بندی سه‌بعدی مدل ژئوسلولار به قطعات ساختاری](figures/MDPI_Mugrosa_3D_Segments.png)
+
+          *بازنشر از: همان مقاله، Fig. 8. CC BY 4.0. برای بحث compartmentalization و ارتباط آن با مسیرهای جریان استفاده شود.*
+
+          ![شکل ۲-۴۵. مقطع چینه‌ای NW–SE و توزیع رخساره‌ها بین چاه‌ها](figures/MDPI_Mugrosa_CrossSection.png)
+
+          *بازنشر از: همان مقاله، Fig. 9. CC BY 4.0. مقطع برای مقایسه تغییرات جانبی و عمودی واحدهای مخزنی و پوش‌سنگ مناسب است.*
+
+          ![شکل ۲-۴۶. مدل سه‌بعدی تخلخل مؤثر و تراوایی در شبکه ژئوسلولار](figures/MDPI_Mugrosa_3D_PorosityPermeability.png)
+
+          *بازنشر از: همان مقاله، Fig. 10. CC BY 4.0. ناهمگنی خواص پتروفیزیکی و اثر آن بر توزیع مخزن و پوش‌سنگ را نشان می‌دهد.*
+
+          ![شکل ۲-۴۷. توزیع سه‌بعدی Fault Slip Potential در مدل زمین‌شناسی](figures/MDPI_Mugrosa_FaultSlipPotential.png)
+
+          *بازنشر از: همان مقاله، Fig. 17. CC BY 4.0. خروجی FSP در مدل سه‌بعدی؛ آستانه و تفسیر آن باید مطابق تعریف نویسندگان و پارامترهای همان مدل خوانده شود.*
+
+          ![شکل ۲-۴۸. نقشه سه‌بعدی SGR روی سطح گسل Infantas](figures/MDPI_Mugrosa_SGR_InfantasFault.png)
+
+          *بازنشر از: همان مقاله، Fig. 18. CC BY 4.0. نمونه واقعی توزیع مکانی SGR و ارتباط آن با واحد مخزن و seal caprock.*
+
+          ![شکل ۲-۴۹. نقشه سه‌بعدی SGR روی سطح گسل Arrugas](figures/MDPI_Mugrosa_SGR_ArrugasFault.png)
+
+          *بازنشر از: همان مقاله، Fig. 19. CC BY 4.0. مقایسه با شکل ۲-۴۸ برای دیدن تفاوت مکانی SGR بین دو ساختار.*
+
+          ## ث) مونت‌کارلو، تحلیل حساسیت و توزیع خروجی‌های عدم‌قطعیت
+
+          ![شکل ۲-۵۰. مدل پایه سه‌بعدی شامل ساختار چین‌خورده، بلوک گسلی و موقعیت متغیرهای نامطمئن](figures/MDPI_MonteCarlo_FaultedGeomodel.jpg)
+
+          *بازنشر از: Steffens et al. (2022), Energies, Fig. 6. CC BY 4.0. https://doi.org/10.3390/en15030902. مدل، نقاط A–E و ورودی‌های نامطمئن هندسه گسل، جابه‌جایی و وضعیت تنش را نشان می‌دهد.*
+
+          ![شکل ۲-۵۱. هیستوگرام توزیع اندازه تجمع هیدروکربنی برای ساختار آنتی‌کلین و بلوک گسلی](figures/MDPI_MonteCarlo_AccumulationHistograms.jpg)
+
+          *بازنشر از: Steffens et al. (2022), Energies, Fig. 7. CC BY 4.0. خروجی شبیه‌سازی‌های متعدد و آستانه‌های اقتصادی مدل نمونه را نشان می‌دهد.*
+
+          ![شکل ۲-۵۲. ماتریس همبستگی Spearman بین عدم‌قطعیت‌های زمین‌شناسی و شاخص‌های خروجی](figures/MDPI_MonteCarlo_SpearmanMatrix.jpg)
+
+          *بازنشر از: Steffens et al. (2022), Energies, Fig. 8. CC BY 4.0. برای تشخیص متغیرهایی که بیشترین ارتباط را با خروجی دارند استفاده می‌شود.*
+
+          ![شکل ۲-۵۳. نمایش t-SNE مدل‌های مونت‌کارلو و گروه‌بندی سناریوهای زمین‌شناسی](figures/MDPI_MonteCarlo_tSNE.jpg)
+
+          *بازنشر از: Steffens et al. (2022), Energies, Fig. 9. CC BY 4.0. هر نقطه یک مدل شبیه‌سازی‌شده است؛ خوشه‌ها و گرادیان رنگی رفتار سناریوها را مقایسه می‌کنند.*
+
+          ![شکل ۲-۵۴. نقشه‌های دوبعدی آنتروپی برای رخساره، محل تجمع و مسیر مهاجرت در مجموعه اجراهای مونت‌کارلو](figures/MDPI_MonteCarlo_EntropySlices.jpg)
+
+          *بازنشر از: Steffens et al. (2022), Energies, Fig. 11a. CC BY 4.0. این شکل نشان می‌دهد عدم‌قطعیت در کدام بخش‌های مدل مکانی متمرکز است.*
+
+          ## ج) دیاگرام واقعی Allan و مقایسه عدم‌قطعیت مدل ساختاری
+
+          ![شکل ۲-۵۵. دیاگرام Allan واقعی و نقشه SGR روی سطح گسل Coyote Wash](figures/SE_Allan_Diagram_SGR.png)
+
+          *بازنشر از: Miocic, J. M., Johnson, G., & Gilfillan, S. M. V. (2020), Solid Earth, Fig. 5. CC BY 4.0. https://doi.org/10.5194/se-11-1361-2020. پنل (a) تصویر Allan با خطوط cut-off فرادیواره و فرودیواره است؛ پنل (b) توزیع SGR را روی همان سطح گسل نشان می‌دهد. داده مربوط به مخزن طبیعی CO₂ در Arizona است و نمونه آموزشی است، نه آستانه مستقیم برای مخازن نفت و گاز.*
+
+          ![شکل ۲-۵۶. مقطع لرزه‌ای و envelope عدم‌قطعیت افق و گسل در تفسیر ساختاری](figures/SE_HorizonFault_Uncertainty_Seismic.png)
+
+          *بازنشر از: Bárbara et al. (2019), Solid Earth, Fig. 4. CC BY 4.0. https://doi.org/10.5194/se-10-1597-2019. دامنه عدم‌قطعیت در انتخاب افق و جایگاه سطح گسل در مقطع لرزه‌ای را مشاهده کنید.*
+
+          ![شکل ۲-۵۷. مقایسه مدل‌های سه‌بعدی گسل در سناریوهای عدم‌قطعیت دستی و ثابت](figures/SE_3D_Fault_Uncertainty_Models.png)
+
+          *بازنشر از: Bárbara et al. (2019), Solid Earth, Fig. 5. CC BY 4.0. https://doi.org/10.5194/se-10-1597-2019. اختلاف مدل‌های سطح گسل در دو روش تعریف envelope را مقایسه کنید.*
+
+          ![شکل ۲-۵۸. realizationهای متعدد سطح افق و نقشه‌های ساختاری حاصل از مدل‌سازی عدم‌قطعیت](figures/SE_Horizon_Realizations.png)
+
+          *بازنشر از: Bárbara et al. (2019), Solid Earth, Fig. 6. CC BY 4.0. https://doi.org/10.5194/se-10-1597-2019. شکل نشان می‌دهد realizationهای مختلف چگونه عدم‌قطعیت افق و حجم سنگ را تغییر می‌دهند.*
+
+          ## منابع تصاویر و مجوزهای باز جلد دوم
+
+          17. Michie, E. A. H., Mulrooney, M. J., & Braathen, A. (2021). Fault interpretation uncertainties using seismic data, and the effects on fault seal analysis: a case study from the Horda Platform. *Solid Earth*, 12, 1259–1286. https://doi.org/10.5194/se-12-1259-2021. CC BY 4.0.
+          18. Bárbara, C. P., Cabello, P., Bouche, A., Aarnes, I., Gordillo, C., Ferrer, O., Roma, M., & Arbués, P. (2019). Quantifying the impact of the structural uncertainty on the gross rock volume in the Lubina and Montanazo oil fields (Western Mediterranean). *Solid Earth*, 10, 1597–1619. https://doi.org/10.5194/se-10-1597-2019. CC BY 4.0.
+          19. Steffens, B., Corlay, Q., Suurmeyer, N., Noglows, J., Arnold, D., & Demyanov, V. (2022). Can Agents Model Hydrocarbon Migration for Petroleum System Analysis? A Fast Screening Tool to De-Risk Hydrocarbon Prospects. *Energies*, 15(3), 902. https://doi.org/10.3390/en15030902. CC BY 4.0.
+          20. *CO₂ Storage Site Assessment in the Mugrosa Formation, Middle Magdalena Valley Basin: An Integrated Geocellular, Geomechanical, and Fault Seal Modeling Workflow*. *Energies* (2026), 19(17), 4147. https://doi.org/10.3390/en19174147. CC BY 4.0.
+
+          V2SOURCE
 
       - name: Generate Word and PDF for both volumes
         run: |

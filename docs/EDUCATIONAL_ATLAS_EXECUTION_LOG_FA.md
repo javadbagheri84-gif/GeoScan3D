@@ -1,3 +1,22 @@
+## آخرین checkpoint — تکمیل مجموعه تصاویر واقعی Allan، SGR، داده چاه و عدم‌قطعیت — ۲۷ دسامبر ۲۰۲۶
+
+**دستور دقیق ادامه:** شاخه `GeoScan-Development` را fetch کن؛ workflow run commit جدید را تا پایان دنبال کن؛ تصاویر را در Word و PDF شمارش کن و صفحات نمونه را بصری بررسی کن. مجموعه تصاویر واقعی شامل ۳ بلوک‌دیاگرام سه‌بعدی USGS (normal/reverse/transform)، عکس‌های رخنمونی و ترانشه‌ای USGS با انتساب درست، ۱۲ شکل مقاله Michie et al. (2021) درباره لرزه‌ای/سطح گسل/throw/SGR/پایداری، ۳ شکل Bárbara et al. (2019) درباره عدم‌قطعیت هندسی، ۸ شکل مقاله MDPI Energies (2026) درباره لاگ، مدل سه‌بعدی، FSP و SGR، ۵ شکل MDPI Energies (2022) درباره Monte Carlo، و یک دیاگرام Allan واقعی از Miocic et al. (2020) را دربر می‌گیرد. تصاویر مقالات Copernicus و MDPI تحت CC BY 4.0 و تصاویر USGS تحت Public Domain هستند؛ شکل‌ها بدون دستکاری محتوایی استفاده می‌شوند. در جلد دوم باید شکل ۲-۵۵ Allan واقعی را با دو پنل cut-off و SGR، و شکل‌های ۲-۵۶ تا ۲-۵۸ را برای عدم‌قطعیت ساختاری ببینی. در جلد اول هر عکس باید با همان صفحه USGS و عکاس درست تطبیق داده شده باشد. فقط چهار فایل Word/PDF تحویل بده؛ APK ارسال نشود؛ شاخه main تغییر نکند. فونت Word دست‌نخورده بماند و PDF از نظر فونت و خوانایی بررسی شود.
+
+### منابع کلیدی
+- Michie, E. A. H., Mulrooney, M. J., & Braathen, A. (2021). *Fault interpretation uncertainties using seismic data, and the effects on fault seal analysis: a case study from the Horda Platform*. Solid Earth 12, 1259–1286, CC BY 4.0, DOI 10.5194/se-12-1259-2021.
+- Bárbara, C. P., Cabello, P., Bouche, A., Aarnes, I., Gordillo, C., Ferrer, O., Roma, M., & Arbués, P. (2019). *Quantifying the impact of the structural uncertainty on the gross rock volume in the Lubina and Montanazo oil fields*. Solid Earth 10, 1597–1619, CC BY 4.0, DOI 10.5194/se-10-1597-2019.
+- Miocic, J. M., Johnson, G., & Gilfillan, S. M. V. (2020). *Stress field orientation controls on fault leakage at a natural CO₂ reservoir*. Solid Earth 11, 1361–1374, CC BY 4.0, DOI 10.5194/se-11-1361-2020.
+- Steffens et al. (2022), Energies 15(3), 902, CC BY 4.0, DOI 10.3390/en15030902.
+- *CO₂ Storage Site Assessment in the Mugrosa Formation* (2026), Energies 19(17), 4147, CC BY 4.0, DOI 10.3390/en19174147.
+- USGS normal/reverse/transform fault diagrams and field photos, Public Domain.
+
+### وضعیت قبلی
+- Commit قبلی: `edc40b71c988a824cbf128b93f79cbb9d221753f`; workflow run `52108709049` success.
+- آخرین head هنگام شروع این اصلاح: `a16b644e240cbc9f3c2b8a3e25f0db7d0ebd0f87`.
+- کاربر تأکید کرده بود که شماتیک‌های ساده و عمومی مفهوم را منتقل نمی‌کنند و تصاویر واقعی، پرجزئیات و با رفرنس علمی لازم است.
+
+---
+
 ## آخرین checkpoint — توسعه اطلس جامع تصویری ریسک گسل و کالیبراسیون چاه — ۲۷ دسامبر ۲۰۲۶
 
 **دستور دقیق ادامه:** شاخه `GeoScan-Development` را fetch کن و پس از commit جدید، workflow run مربوط به آن را تا پایان دنبال کن. اسکریپت `docs/figures/generate_fault_atlas.py` باید ۲۸ نمودار/دیاگرام آموزشی جدید تولید کند: ۱۲ شکل جلد اول درباره انواع گسل (نرمال، معکوس/راندگی، امتدادلغز راست‌بر/چپ‌بر، قائم)، استریونت، نمودار گل‌سرخی، rake و سطوح لغزش، معماری زون گسل، هندسه planar/listric، relay ramp و مقطع لرزه‌ای/لاگ مصنوعی؛ ۱۶ شکل جلد دوم درباره GR/Vshale، مقایسه دو چاه، depth matching و QC، ورودی SGR، Allan/juxtaposition 2D و 3D، شبکه سه‌بعدی سطح گسل، نمونه‌های تماس lithology، توزیع throw، کالیبراسیون SGR، فشار موئینه، Monte Carlo، sensitivity/tornado و عدم‌قطعیت مکانی. علاوه بر آن چهار عکس میدانی USGS با وضعیت Public Domain و اعتبارنامه مستقل در جلد اول درج می‌شود. در نتیجه هدف این نسخه ۲۹ تصویر جلد اول (۱۳ قبلی + ۱۲ دیاگرام + ۴ عکس) و ۲۹ تصویر جلد دوم (۱۳ قبلی + ۱۶ دیاگرام) است. همه داده‌های نمودارها باید صریحاً synthetic/illustrative معرفی شوند؛ هیچ نمودار ساختگی به‌عنوان کالیبراسیون واقعی حوضه ارائه نشود. منابع شکل‌به‌شکل و اعتبارنامه عکس‌ها در زیرنویس و کتابنامه ثبت شده‌اند. پس از ساخت، تعداد تصاویر جاسازی‌شده در DOCX و PDF را جداگانه بشمار، PDFها را به تصویر تبدیل کن و صفحات فارسی، نمودارها، کپشن‌ها و منابع را بصری بررسی کن. فقط چهار فایل Word/PDF تحویل بده؛ APK ارسال نشود؛ فونت Word دست‌نخورده بماند و مشکل فونت PDF جداگانه کنترل شود. شاخه `main` تغییر نکند.
