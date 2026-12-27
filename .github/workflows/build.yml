@@ -67,15 +67,20 @@ jobs:
       - name: Install document toolchain and Persian fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra librsvg2-bin
           fc-match "Noto Sans"
           fc-match "Noto Sans Arabic"
           fc-match "Noto Sans Mono"
 
       - name: Prepare two-volume source documents
         run: |
-          mkdir -p docs/generated build/guides
+          mkdir -p docs/generated build/guides/figures
           cp docs/GEOSCAN3D_GEOLOGY_TECTONICS_SCIENTIFIC_GUIDE_FA.md build/guides/Volume1_Scientific_FA.md
+          # Convert repository SVG figures to PNG so both DOCX and XeLaTeX PDF embed them reliably.
+          cp docs/figures/*.svg build/guides/figures/
+          for svg in build/guides/figures/*.svg; do
+            rsvg-convert --width 1800 --output "${svg%.svg}.png" "$svg"
+          done
           {
             printf '# جلد دوم: راهنمای نرم‌افزار و آموزش عملی GeoScan3D — تحلیل ریسک گسل\n\n'
             printf '> نسخه آموزشی تجمیعی؛ وضعیت قابلیت‌های نرم‌افزاری باید با سورس و آزمون اجرایی تأیید شود.\n\n'
@@ -85,6 +90,29 @@ jobs:
             printf '\n\n---\n\n# پیوست دامنه، معماری و معیارهای پذیرش\n\n'
             cat docs/TECTONICS_FAULT_RISK_REQUIREMENTS_FA.md
           } > build/guides/Volume2_Practical_FA.md
+          # Point the four Volume 2 figures at the PNGs generated above.
+          sed -i 's/\.svg)/.png)/g' build/guides/Volume2_Practical_FA.md
+          # Volume 1 had no figure references; add a curated scientific figure appendix.
+          cat >> build/guides/Volume1_Scientific_FA.md <<'FIGURES'
+
+          ---
+
+          # پیوست تصویری جلد اول — شکل‌های مفهومی زمین‌شناسی و تکتونیک
+
+          شکل‌های زیر شماتیک آموزشی‌اند و جایگزین داده صحرایی، مقطع واقعی، تصویر مغزه یا تحلیل اختصاصی منطقه نیستند.
+
+          ![نردبان مقیاس در زمین‌شناسی و تحلیل گسل](figures/geology_scale_ladder.png)
+
+          ![آناتومی گسل و مؤلفه‌های جنبشی](figures/fault_anatomy_kinematics.png)
+
+          ![ریزساختار سنگ گسل و مسیرهای بالقوه جریان](figures/A04_fault_rock_microstructures.png)
+
+          ![اجزای سنگ‌شناسی: دانه، ماتریکس، سیمان و فضای منفذی](figures/A01_grain_matrix_cement_thin_section.png)
+
+          ![انواع منافذ و پیوستگی شبکه تخلخل](figures/A02_pore_types_connectivity.png)
+
+          ![ترشوندگی و مفهوم فشار ورود موئینه](figures/A05_wettability_capillary_pressure.png)
+          FIGURES
 
       - name: Generate Word and PDF for both volumes
         run: |
@@ -95,23 +123,23 @@ jobs:
           \setdefaultlanguage{persian}
           \setotherlanguage{english}
           \setmainfont{Noto Sans}
-          \newfontfamily\persianfont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\persianfont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Sans Arabic}
           \newfontfamily\englishfont{Noto Sans}
-          \newfontfamily\farsifont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
-          \newfontfamily\arabicfont[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\farsifont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Sans Arabic}
+          \newfontfamily\arabicfont[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Sans Arabic}
           % Polyglossia also needs Arabic-script sans-serif bindings when the main sans font is Latin-only.
-          \newfontfamily\arabicfontsf[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
-          \newfontfamily\persianfontsf[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\arabicfontsf[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Sans Arabic}
+          \newfontfamily\persianfontsf[Script=Arabic,Language=Persian,Scale=1.0]{Noto Sans Arabic}
           % Monospace runs may also contain Persian/Arabic text; bind the script explicitly.
-          \newfontfamily\arabicfonttt[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
-          \newfontfamily\persianfonttt[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\arabicfonttt[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Sans Arabic}
+          \newfontfamily\persianfonttt[Script=Arabic,Language=Persian,Scale=1.0]{Noto Sans Arabic}
           \setmonofont{Noto Sans Mono}
           TEX
           FONT='Noto Sans'
-          pandoc build/guides/Volume1_Scientific_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.docx
-          pandoc build/guides/Volume1_Scientific_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans" -V monofont="Noto Sans Mono" -H build/guides/pdf-fonts.tex -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.pdf
-          pandoc build/guides/Volume2_Practical_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.docx
-          pandoc build/guides/Volume2_Practical_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans" -V monofont="Noto Sans Mono" -H build/guides/pdf-fonts.tex -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.pdf
+          pandoc --resource-path=build/guides build/guides/Volume1_Scientific_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.docx
+          pandoc --resource-path=build/guides build/guides/Volume1_Scientific_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans" -V monofont="Noto Sans Mono" -H build/guides/pdf-fonts.tex -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.pdf
+          pandoc --resource-path=build/guides build/guides/Volume2_Practical_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.docx
+          pandoc --resource-path=build/guides build/guides/Volume2_Practical_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans" -V monofont="Noto Sans Mono" -H build/guides/pdf-fonts.tex -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.pdf
           ls -lh docs/generated
 
       - name: Publish generated documents to development branch
