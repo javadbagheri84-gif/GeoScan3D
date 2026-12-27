@@ -177,3 +177,8 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 ### نمودارهای Monte Carlo Fault Seal
 - [FS08 — هیستوگرام SGR](figures/FS08_SGR_histogram.svg) و [FS09 — CDF تجربی SGR](figures/FS09_SGR_empirical_CDF.svg).
 - وضعیت: از ۲۰٬۰۰۰ realization فرضی تولید شدند؛ XML و رندر SVG این دو فایل کنترل شد. این نمودارها توزیع سناریوهای فرضی‌اند، نه احتمال seal.
+
+
+### تحلیل حساسیت وابستگی‌پذیر Fault Seal
+- [سند Shapley effects برای ورودی‌های وابسته](GEOSCAN3D_FAULT_SEAL_SENSITIVITY_DEPENDENT_FA.md): نمونه‌گیری شرطی Gaussian copula، تخصیص واریانس، مقایسه با فرض استقلال و محدودیت تفسیر.
+- وضعیت: محاسبه آموزشی انجام شده؛ ورودی‌ها مصنوعی‌اند و کالیبراسیون یا احتمال seal ادعا نمی‌شود.
