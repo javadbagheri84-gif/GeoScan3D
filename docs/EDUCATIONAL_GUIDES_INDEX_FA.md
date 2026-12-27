@@ -102,3 +102,7 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 
 ### آخرین ممیزی بسته A — A12
 در ممیزی ۲۷ دسامبر ۲۰۲۶، فراداده دو تصویر Commons و اسلاید آرکوز GeoLab دوباره بررسی شدند. یک تعارض سن Triassic/Jurassic در صفحه Lithic-arenite Commons ثبت و سن معلق شد؛ مجوز کپی تصویر Corrib نامشخص ماند. به هر هشت SVG عنوان و شرح دسترس‌پذیری افزوده شد. پذیرش نهایی بسته A هنوز به حل این موارد، بازبینی متخصص، داده آزمایشگاهی و آزمون رندر/PDF وابسته است. نقطه ادامه در دفتر اجرای مراحل ثبت شده است.
+
+
+### تکمیل بررسی سن Wolfville در A12
+تعارض سن در صفحه Commons با منبع مستقل بررسی شد. جدول چینه‌شناسی Nova Scotia Department of Mines، Wolfville Formation را در تریاس قرار می‌دهد؛ مقاله UNB درباره Fundy Basin نیز بخش عمده Wolfville را احتمالاً تریاس میانه تا کرنینی می‌داند. بنابراین سن تریاس برای سازند پذیرفته شد و کپشن قدیمی Jurassic در تاریخچه تصویر به‌عنوان ناسازگاری فراداده‌ای ثبت شد. منابع: https://novascotia.ca/natr/meb/data/pubs/memoir06/Memoir06.pdf#page=35 ؛ https://journals.lib.unb.ca/ag/en/article/download/22070/27990?inline=1
