@@ -83,7 +83,7 @@ jobs:
       - name: Generate Word and PDF for both volumes
         run: |
           set -e
-          FONT='Noto Naskh Arabic'
+          FONT='Noto Sans Arabic'
           pandoc build/guides/Volume1_Scientific_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.docx
           pandoc build/guides/Volume1_Scientific_FA.md --from markdown --pdf-engine=xelatex --toc --metadata title="جلد اول: راهنمای علمی زمین‌شناسی و تکتونیک گسل" --metadata lang=fa-IR -V mainfont="$FONT" -V sansfont="Noto Sans Arabic" -V monofont="Noto Sans Mono" -V geometry:margin=22mm -o docs/generated/GeoScan3D_Fault_Risk_Volume1_Scientific_FA.pdf
           pandoc build/guides/Volume2_Practical_FA.md --from markdown --to docx --standalone --toc --metadata title="جلد دوم: راهنمای نرم‌افزار و آموزش عملی تحلیل ریسک گسل" --metadata lang=fa-IR -o docs/generated/GeoScan3D_Fault_Risk_Volume2_Practical_FA.docx
