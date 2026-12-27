@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-labelledby="t d">
+<title id="t">توزیع فراوانی SGR در مثال Monte Carlo</title>
+<desc id="d">هیستوگرام چگالی نرمال‌شده SGR از ۲۰ هزار realization فرضی با seed ثابت؛ محور افقی درصد SGR و محور عمودی چگالی نسبی است.</desc>
+<rect width="760" height="360" fill="white"/>
+<text x="380" y="30" text-anchor="middle" font-family="sans-serif" font-size="17">Illustrative SGR histogram (N=20,000)</text>
+<line x1="70" y1="270" x2="690" y2="270" stroke="#333"/>
+<line x1="70" y1="70" x2="70" y2="270" stroke="#333"/>
+<rect x="70.0" y="252.8" width="18.2" height="17.2" fill="#4B88C7"/><rect x="89.4" y="223.2" width="18.2" height="46.8" fill="#4B88C7"/><rect x="108.8" y="194.1" width="18.2" height="75.9" fill="#4B88C7"/><rect x="128.1" y="177.8" width="18.2" height="92.2" fill="#4B88C7"/><rect x="147.5" y="147.4" width="18.2" height="122.6" fill="#4B88C7"/><rect x="166.9" y="135.0" width="18.2" height="135" fill="#4B88C7"/><rect x="186.3" y="121.0" width="18.2" height="149" fill="#4B88C7"/><rect x="205.6" y="111.6" width="18.2" height="158.4" fill="#4B88C7"/><rect x="225.0" y="109.3" width="18.2" height="160.7" fill="#4B88C7"/><rect x="244.4" y="90.0" width="18.2" height="180" fill="#4B88C7"/><rect x="263.8" y="92.9" width="18.2" height="177.1" fill="#4B88C7"/><rect x="283.1" y="90.8" width="18.2" height="179.2" fill="#4B88C7"/><rect x="302.5" y="90.8" width="18.2" height="179.2" fill="#4B88C7"/><rect x="321.9" y="104.9" width="18.2" height="165.1" fill="#4B88C7"/><rect x="341.3" y="119.9" width="18.2" height="150.1" fill="#4B88C7"/><rect x="360.6" y="128.9" width="18.2" height="141.1" fill="#4B88C7"/><rect x="380.0" y="141.2" width="18.2" height="128.8" fill="#4B88C7"/><rect x="399.4" y="157.3" width="18.2" height="112.7" fill="#4B88C7"/><rect x="418.8" y="168.2" width="18.2" height="101.8" fill="#4B88C7"/><rect x="438.1" y="171.7" width="18.2" height="98.3" fill="#4B88C7"/><rect x="457.5" y="183.1" width="18.2" height="86.9" fill="#4B88C7"/><rect x="476.9" y="201.0" width="18.2" height="69" fill="#4B88C7"/><rect x="496.3" y="203.3" width="18.2" height="66.7" fill="#4B88C7"/><rect x="515.6" y="212.6" width="18.2" height="57.4" fill="#4B88C7"/><rect x="535.0" y="227.0" width="18.2" height="43" fill="#4B88C7"/><rect x="554.4" y="224.3" width="18.2" height="45.7" fill="#4B88C7"/><rect x="573.8" y="237.8" width="18.2" height="32.2" fill="#4B88C7"/><rect x="593.1" y="243.0" width="18.2" height="27" fill="#4B88C7"/><rect x="612.5" y="255.6" width="18.2" height="14.4" fill="#4B88C7"/><rect x="631.9" y="255.3" width="18.2" height="14.7" fill="#4B88C7"/><rect x="651.3" y="263.0" width="18.2" height="7" fill="#4B88C7"/><rect x="670.6" y="267.4" width="18.2" height="2.6" fill="#4B88C7"/>
+<g font-family="sans-serif" font-size="12" fill="#222">
+<text x="380" y="330" text-anchor="middle">SGR (%)</text>
+<text x="20" y="170" transform="rotate(-90 20 170)" text-anchor="middle">Relative density (scaled)</text>
+<text x="70" y="290" text-anchor="middle">19.65</text><text x="380" y="290" text-anchor="middle">32.88</text><text x="690" y="290" text-anchor="middle">46.11</text>
+<text x="55" y="274" text-anchor="end">0</text><text x="55" y="94" text-anchor="end">180</text>
+</g>
+<text x="380" y="350" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#555">Illustrative synthetic inputs — not a field probability</text>
+</svg>
