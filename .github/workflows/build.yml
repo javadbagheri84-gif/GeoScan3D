@@ -99,6 +99,9 @@ jobs:
           \newfontfamily\englishfont{Noto Sans}
           \newfontfamily\farsifont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
           \newfontfamily\arabicfont[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
+          % Polyglossia also needs Arabic-script sans-serif bindings when the main sans font is Latin-only.
+          \newfontfamily\arabicfontsf[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\persianfontsf[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
           \setmonofont{Noto Sans Mono}
           TEX
           FONT='Noto Sans'
