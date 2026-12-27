@@ -90,10 +90,15 @@ jobs:
         run: |
           set -e
           cat > build/guides/pdf-fonts.tex <<'TEX'
-          % Keep Latin/technical text in a Latin-capable family and Persian in an Arabic-script family.
+          % Explicit Polyglossia font bindings: Pandoc's Persian language uses \persianfont.
+          \usepackage{polyglossia}
+          \setdefaultlanguage{persian}
+          \setotherlanguage{english}
           \setmainfont{Noto Sans}
-          \newfontfamily\farsifont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Sans Arabic}
-          \newfontfamily\arabicfont[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Sans Arabic}
+          \newfontfamily\persianfont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\englishfont{Noto Sans}
+          \newfontfamily\farsifont[Script=Arabic,Language=Persian,Scale=1.0]{Noto Naskh Arabic}
+          \newfontfamily\arabicfont[Script=Arabic,Language=Arabic,Scale=1.0]{Noto Naskh Arabic}
           \setmonofont{Noto Sans Mono}
           TEX
           FONT='Noto Sans'
