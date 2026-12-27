@@ -131,3 +131,9 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - [شکل FS01 — کنترل هندسه گسل در 2D](figures/FS01_fault_geometry_QA_2D.svg).
 - [شکل FS02 — کنترل توپولوژی سطح گسل در 3D](figures/FS02_fault_surface_topology_QA_3D.svg).
 - وضعیت: فایل‌ها در شاخه توسعه ایجاد شده‌اند؛ اعتبارسنجی XML با parser و رندر تصویری هنوز انجام نشده و شکل‌ها شماتیک آموزشی‌اند.
+
+
+### محتوای تولیدشده Fault Seal — Juxtaposition/Allan
+- [راهنمای گزارش Fault Seal، بخش ۱۲](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): روش نمونه‌برداری سطح، ساخت پنل Allan، تفسیر تماس‌ها و محدودیت استنتاج.
+- [شکل FS03 — پنل Juxtaposition/Allan](figures/FS03_fault_juxtaposition_allan.svg).
+- وضعیت: فایل در شاخه توسعه ایجاد شده؛ اعتبارسنجی XML با parser و رندر تصویری هنوز انجام نشده است. شکل شماتیک آموزشی است.
