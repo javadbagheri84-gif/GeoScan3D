@@ -579,3 +579,7 @@ Monte Carlo روشی برای انتشار عدم‌قطعیت ورودی‌ها
 - [FS08 — هیستوگرام SGR](figures/FS08_SGR_histogram.svg) و [FS09 — CDF تجربی SGR](figures/FS09_SGR_empirical_CDF.svg) از همان realizationهای مثال ساخته شده‌اند.
 - آزمون پیشوندهای N=1,000 تا 20,000 و پنج seed مستقل انجام شد؛ جزئیات و جدول‌ها در [سند مثال Monte Carlo](GEOSCAN3D_FAULT_SEAL_MONTE_CARLO_EXAMPLE_FA.md) است.
 - پایداری عددی در این مثال فرضی، کالیبراسیون یا احتمال واقعی seal/leak را اثبات نمی‌کند.
+
+
+### تحلیل حساسیت با ورودی‌های وابسته
+در مثال آموزشی، Shapley effects با توزیع مشترک Gaussian copula محاسبه شده است. سند [تحلیل حساسیت وابستگی‌پذیر](GEOSCAN3D_FAULT_SEAL_SENSITIVITY_DEPENDENT_FA.md) روش شرطی، سهم‌های واریانس و مقایسه تشخیصی با فرض استقلال را مستند می‌کند. سهم‌های Shapley، اثر علّی یا احتمال seal نیستند و فقط در چارچوب مدل و توزیع مشترک همان مثال تفسیر می‌شوند.
