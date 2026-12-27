@@ -184,3 +184,7 @@ Fault Seal، مکانیک بازفعال‌شدن، ریسک عملیاتی و P
 
 ## تحلیل تماس چینه‌ای در امتداد گسل
 پس از QA هندسه، پنل Allan/Juxtaposition را طبق بخش ۱۲ [راهنمای آغازین گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) بسازید. [شکل FS03](figures/FS03_fault_juxtaposition_allan.svg) منطق مقایسه واحدهای دو سوی گسل را نشان می‌دهد. تماس Sand–Shale یا Shale–Shale به‌تنهایی اثبات seal نیست و باید با شواهد مستقل ارزیابی شود.
+
+
+## زنجیره GR، Vshale و SGR
+پس از QA هندسه و پنل Allan، محاسبات GR→Vshale→SGR طبق بخش ۱۳ [راهنمای آغازین گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) انجام شود. [شکل FS04](figures/FS04_GR_Vshale_SGR_workflow.svg) مسیر مفهومی را نمایش می‌دهد. endpoints، روش تبدیل، پنجره جابه‌جایی، هم‌ترازی عمقی و عدم‌قطعیت باید ثبت شوند؛ SGR شاخص است و نه احتمال مستقیم seal.
