@@ -135,3 +135,25 @@ for name, x in [("Pe",pe),("delta_rho",drho),("h",h)]:
 - *Uncertainty in fault seal parameters: implications for CO₂ column height retention and storage capacity in geological CO₂ storage projects* (2019), Solid Earth — رابطه SGR و محدودیت الگوریتم در نمایش پیچیدگی واقعی سنگ گسل: https://se.copernicus.org/articles/10/951/2019/se-10-951-2019.html
 - *Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis* (2024), Journal of Structural Geology — اثر عدم‌قطعیت هندسه و پارامترهای مشتق‌شده: https://doi.org/10.1016/j.jsg.2024.105158
 - IEAGHG (2021), *Towards improved guidelines for cost evaluation of carbon capture and storage* — توضیح ساختار وابستگی/copula و هشدار درباره توزیع‌های ورودی نامطمئن: https://ieaghg.org/publications/2021-TR05%20White%20Paper%20Towards%20improved%20guidelines%20for%20cost%20evaluation%20of%20carbon%20capture%20and%20storage.pdf
+
+
+## 10. نمودارهای توزیع و آزمون پایداری عددی
+دو نمودار از همان ۲۰٬۰۰۰ realization و همان seed تولید و به مخزن افزوده شدند:
+- [FS08 — هیستوگرام SGR](figures/FS08_SGR_histogram.svg): هیستوگرام ۳۲ بازه‌ای با چگالی نرمال‌شده.
+- [FS09 — CDF تجربی SGR](figures/FS09_SGR_empirical_CDF.svg): تابع توزیع تجمعی تجربی بر اساس مقادیر مرتب‌شده.
+
+### بررسی همگرایی با پیشوندهای نمونه ثابت
+با استفاده از پیشوندهای همان توالی تصادفی seed=20261227:
+
+| N | SGR P10 | SGR P50 | SGR P90 | فراوانی (P_e>P_b) |
+|---:|---:|---:|---:|---:|
+| ۱٬۰۰۰ | ۲۳٫۵۱۴ | ۲۹٫۷۵۳ | ۳۸٫۰۸۱ | ۰٫۴۷۲۰ |
+| ۲٬۵۰۰ | ۲۳٫۶۵۸ | ۲۹٫۵۹۷ | ۳۸٫۱۳۷ | ۰٫۴۵۴۸ |
+| ۵٬۰۰۰ | ۲۳٫۵۸۸ | ۲۹٫۶۹۲ | ۳۸٫۱۵۶ | ۰٫۴۵۵۴ |
+| ۱۰٬۰۰۰ | ۲۳٫۵۱۴ | ۲۹٫۷۰۱ | ۳۸٫۰۳۵ | ۰٫۴۵۷۲ |
+| ۲۰٬۰۰۰ | ۲۳٫۴۳۳ | ۲۹٫۶۷۶ | ۳۷٫۹۳۴ | ۰٫۴۶۳۵ |
+
+### تکرار با seedهای مستقل
+برای N=20,000 و seedهای ۲۰۲۶۱۲۲۷ تا ۲۰۲۶۱۲۳۱، بازه مقادیر P10 بین ۲۳٫۳۶۹ تا ۲۳٫۴۳۳، P50 بین ۲۹٫۶۶۲ تا ۲۹٫۷۱۱ و P90 بین ۳۷٫۸۱۷ تا ۳۷٫۹۹۷ درصد بود. فراوانی معیار مستقل (P_e>P_b) بین ۰٫۴۵۹۱ و ۰٫۴۶۵۹ تغییر کرد. این تکرارها نشان می‌دهند اعداد این مثال در این دامنه N/seed نسبتاً پایدارند؛ اما پایداری عددی، اعتبار زمین‌شناختی ورودی‌های فرضی یا احتمال seal را اثبات نمی‌کند.
+
+**QA نمودارها:** فایل‌های SVG محلی با XML parser اعتبارسنجی و با CairoSVG به PNG رندر شدند. این آزمون برای FS08/FS09 انجام شده است؛ وضعیت FS06/FS07 و سایر SVGهای قدیمی جداگانه باید بررسی شود.
