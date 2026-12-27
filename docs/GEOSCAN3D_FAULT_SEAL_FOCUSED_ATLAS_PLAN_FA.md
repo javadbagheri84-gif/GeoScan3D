@@ -156,3 +156,10 @@
 - راهنمای گام‌به‌گام، تفسیر Sand–Sand/Sand–Shale/Shale–Shale، کنترل کیفیت و مرز استنتاج در [راهنمای گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md)، بخش ۱۲ اضافه شد.
 - این تحلیل هندسی-چینه‌ای است و seal یا leakage را به‌تنهایی اثبات نمی‌کند.
 - گام بعد: زنجیره GR→Vshale→SGR و ثبت روش/پارامترها.
+
+
+## پیشرفت زنجیره GR→Vshale→SGR
+- شکل FS04 ایجاد شد: [نمودار GR–Vshale–SGR](figures/FS04_GR_Vshale_SGR_workflow.svg).
+- بخش ۱۳ راهنمای گزارش، کنترل کیفیت GR، انتخاب GRclean/GRshale، IGR، روش‌های Linear/Larionov/Steiber/Clavier، تعریف پنجره و فرمول وزنی SGR و QA را شرح می‌دهد.
+- Vshale و SGR مشتق‌شده از GR مشترک در تحلیل عدم‌قطعیت مستقل فرض نمی‌شوند؛ آستانه جهانی SGR نیز تعریف نشده است.
+- گام بعد: جدول مقایسه سازوکارهای seal/leak و شواهد لازم برای هر سازوکار.
