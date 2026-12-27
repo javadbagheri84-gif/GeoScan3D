@@ -565,3 +565,11 @@ Monte Carlo روشی برای انتشار عدم‌قطعیت ورودی‌ها
 - *Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis* (2024), Journal of Structural Geology: https://doi.org/10.1016/j.jsg.2024.105158 — اثر عدم‌قطعیت تفسیر هندسه گسل بر پارامترهای مشتق‌شده.
 - AAPG Wiki, *Limitations of quantitative fault seal analysis*: https://wiki.aapg.org/index.php?mobileaction=toggle_view_desktop&title=Limitations_of_quantitative_fault_seal_analysis — ضرورت کالیبراسیون آستانه SGR برای حوضه/داده مربوط و محدودیت تعمیم.
 - AAPG Wiki, *Fault seal quantitative prediction*: https://wiki.aapg.org/Fault_seal_quantitative_prediction%3A_shale_smear_factor%2C_shale_gouge_ratio%2C_and_smear_gouge_ratio — تعریف و مبنای محاسبه SGR.
+
+
+## ملحق ۱۶-الف — مثال عددی آموزشی Monte Carlo
+مثال کاملاً فرضی و قابل بازتولید، شامل تولید ورودی‌های هم‌بسته GR/throw، محاسبه مجدد Vshale و SGR در هر realization، و مقایسه مستقل فشار ورود موئینه با فشار شناوری، در سند [مثال عددی Monte Carlo برای Fault Seal](GEOSCAN3D_FAULT_SEAL_MONTE_CARLO_EXAMPLE_FA.md) ثبت شده است.
+
+**نتیجه آموزشی با N=20,000 و seed=20261227:** صدک‌های SGR برابر P10=23.43%، P50=29.68% و P90=37.93% هستند. برای معیار فرضی مستقل (P_e>P_b)، فراوانی عبور 46.35% به‌دست آمد؛ این مقدار احتمال seal/leak نیست. فرض‌ها، کد، ماتریس وابستگی، کنترل‌ها و محدودیت‌ها در سند مثال آمده‌اند.
+
+**محدودیت:** این محاسبه با ورودی‌های مصنوعی انجام شده و هیچ کالیبراسیون محلی، داده مغزه، مدل سه‌بعدی یا قابلیت اجرایی GeoScan3D را اثبات نمی‌کند. نمودارهای histogram/CDF و آزمون همگرایی هنوز باز هستند.
