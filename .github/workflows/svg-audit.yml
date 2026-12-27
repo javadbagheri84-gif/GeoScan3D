@@ -1,0 +1,67 @@
+name: Validate and render educational SVG figures
+
+on:
+  push:
+    branches: [GeoScan-Development]
+    paths:
+      - 'docs/figures/*.svg'
+      - '.github/workflows/svg-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install SVG validation and rendering tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install lxml cairosvg
+
+      - name: Parse, audit and render all educational SVGs
+        run: |
+          set -euo pipefail
+          mkdir -p build/svg-render
+          python - <<'PY'
+          from pathlib import Path
+          from lxml import etree
+          import cairosvg
+          files = sorted(Path("docs/figures").glob("*.svg"))
+          if not files:
+              raise SystemExit("No SVG files found")
+          for path in files:
+              parser = etree.XMLParser(resolve_entities=False, no_network=True, recover=False)
+              root = etree.parse(str(path), parser).getroot()
+              if not root.tag.endswith("svg"):
+                  raise SystemExit(f"{path}: root is not SVG")
+              if root.xpath("//*[local-name()='script' or local-name()='foreignObject']"):
+                  raise SystemExit(f"{path}: active/foreign content is not allowed")
+              for el in root.iter():
+                  for key, value in el.attrib.items():
+                      if key.endswith("href") and (value.startswith("http:") or value.startswith("https:")):
+                          raise SystemExit(f"{path}: external href is not allowed: {value}")
+              out = Path("build/svg-render") / (path.stem + ".png")
+              cairosvg.svg2png(url=str(path), write_to=str(out), output_width=1600)
+              if not out.exists() or out.stat().st_size < 100:
+                  raise SystemExit(f"{path}: rendered PNG missing or unexpectedly small")
+              print(f"PASS {path}: XML valid; rendered {out} ({out.stat().st_size} bytes)")
+          print(f"Validated and rendered {len(files)} SVG files.")
+          PY
+
+      - name: Upload rendered previews
+        uses: actions/upload-artifact@v4
+        with:
+          name: GeoScan3D-Educational-SVG-Previews
+          path: build/svg-render/*.png
+          if-no-files-found: error
+          retention-days: 30
