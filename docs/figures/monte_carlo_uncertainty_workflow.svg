@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+<title id="t">Monte Carlo uncertainty workflow</title><desc id="d">Flow diagram from uncertain input distributions through correlated sampling, model evaluation, convergence and output distributions.</desc>
+<rect width="1200" height="680" fill="#fbfcfe"/><text x="600" y="48" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#20354a">MONTE CARLO — UNCERTAINTY PROPAGATION</text>
+<g font-family="Arial" font-size="21" text-anchor="middle"><rect x="55" y="190" width="220" height="115" rx="16" fill="#e9f1f8" stroke="#47718e" stroke-width="3"/><text x="165" y="235" fill="#20354a">1. Define uncertain</text><text x="165" y="267" fill="#20354a">inputs &amp; distributions</text>
+<rect x="345" y="190" width="220" height="115" rx="16" fill="#eaf4ed" stroke="#4f8a5b" stroke-width="3"/><text x="455" y="235" fill="#285b34">2. Sample inputs</text><text x="455" y="267" fill="#285b34">with dependencies</text>
+<rect x="635" y="190" width="220" height="115" rx="16" fill="#fff3df" stroke="#b78336" stroke-width="3"/><text x="745" y="235" fill="#80551d">3. Evaluate physical</text><text x="745" y="267" fill="#80551d">/ geological model</text>
+<rect x="925" y="190" width="220" height="115" rx="16" fill="#f7e9e8" stroke="#b85b52" stroke-width="3"/><text x="1035" y="235" fill="#8b302b">4. Store outcome</text><text x="1035" y="267" fill="#8b302b">for each iteration</text>
+<rect x="775" y="430" width="300" height="115" rx="16" fill="#e9f1f8" stroke="#47718e" stroke-width="3"/><text x="925" y="475" fill="#20354a">5. Check convergence</text><text x="925" y="507" fill="#20354a">and sensitivity</text>
+<rect x="255" y="430" width="330" height="115" rx="16" fill="#eaf4ed" stroke="#4f8a5b" stroke-width="3"/><text x="420" y="475" fill="#285b34">6. Report probability,</text><text x="420" y="507" fill="#285b34">quantiles &amp; limitations</text></g>
+<g stroke="#536f82" stroke-width="5" fill="none"><path d="M275 247H335 M565 247H625 M855 247H915 M1035 305V410H925V420 M775 487H595"/></g>
+<g fill="#536f82"><path d="M335 247l-14 -9v18z"/><path d="M625 247l-14 -9v18z"/><path d="M915 247l-14 -9v18z"/><path d="M925 420l-9 -14h18z"/><path d="M595 487l14 -9v18z"/></g>
+<path d="M420 430V365H455V315" stroke="#4f8a5b" stroke-width="3" stroke-dasharray="8 7" fill="none"/><text x="600" y="620" text-anchor="middle" font-family="Arial" font-size="19" fill="#475569">Repeat steps 2–4 for N realizations; N alone does not guarantee validity.</text>
+</svg>
