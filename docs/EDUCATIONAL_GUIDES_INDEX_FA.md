@@ -143,3 +143,9 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - [راهنمای گزارش Fault Seal، بخش ۱۳](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): QC لاگ، IGR، تبدیل‌های Vshale، فرمول/پنجره SGR و محدودیت تفسیر.
 - [شکل FS04 — GR→Vshale→SGR](figures/FS04_GR_Vshale_SGR_workflow.svg).
 - وضعیت: فایل در شاخه توسعه ایجاد شده؛ parser XML و رندر تصویری هنوز انجام نشده است. نمودار شماتیک آموزشی است.
+
+
+### محتوای تولیدشده Fault Seal — سازوکارهای Seal/Leak
+- [راهنمای گزارش Fault Seal، بخش ۱۴](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): مقایسه سازوکارها، شواهد مستقیم، آزمون‌های ترجیحی و محدودیت استنتاج.
+- [شکل FS05 — مقایسه سازوکارهای آب‌بندی و نشت](figures/FS05_fault_seal_leak_mechanisms.svg).
+- وضعیت: فایل در شاخه توسعه ایجاد شده؛ parser XML و رندر تصویری هنوز انجام نشده است. شکل مفهومی و شماتیک است.
