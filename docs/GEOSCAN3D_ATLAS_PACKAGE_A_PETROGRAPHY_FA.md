@@ -90,26 +90,6 @@ P_e = \frac{2\gamma\cos\theta}{r}
 - رابطه موئینه همراه فرض هندسی و تعریف زاویه تماس آمده است.
 - داده واقعی، مثال فرضی و شماتیک از هم جدا شده‌اند.
 
-## منابع و مراجع
-
-### الف) منابع فارسی
-- تاکر، موریس ای. (۱۳۹۳). *سنگ‌شناسی رسوبی*. ترجمه سیدرضا موسوی‌حرمی و اسدالله محبوبی، چاپ یازدهم، جهاد دانشگاهی واحد مشهد، ۴۹۳ ص. شابک: 978-964-324-060-8.
-- شرفی، محمود؛ موسوی، سیدرضا؛ محبوبی، اسدالله؛ و جعفرزاده، مهدی. (۱۳۹۷). پتروگرافی و ژئوشیمی ماسه‌سنگ‌های سازند جیرود در البرز مرکزی، کاربرد در تعیین خاستگاه و جایگاه زمین‌ساختی. *رسوب‌شناسی کاربردی*، پیاپی ۱۲، صص. ۱–۲۴. [رکورد فهرست نشریه](https://www.magiran.com/volume/150318).
-
-### ب) منابع لاتین
-- Bear, J. (1972). *Dynamics of Fluids in Porous Media*. Elsevier.
-- Bonto, M., et al. (2021). Review of caprock and fault seal behaviour. *Earth-Science Reviews*. https://backend.orbit.dtu.dk/ws/portalfiles/portal/264095498/1_s2.0_S0012825221003275_main.pdf
-- Bradford, S. A., & Leij, F. J. (1996). Predicting two- and three-fluid capillary pressure–saturation relationships of porous media with fractional wettability. *Water Resources Research, 32*(2), 251–259. https://doi.org/10.1029/95WR03239
-- Dullien, F. A. L. (1992). *Porous Media: Fluid Transport and Pore Structure* (2nd ed.). Academic Press.
-- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
-
-## منابع علمی برای تکمیل ارجاع کتاب‌شناختی
-- Bear, J. (1972), *Dynamics of Fluids in Porous Media*, Elsevier — مبانی جریان در محیط متخلخل.
-- Dullien, F. A. L. (1992), *Porous Media: Fluid Transport and Pore Structure*, 2nd ed., Academic Press — ساختار منافذ و انتقال سیال.
-- Tiab, D. & Donaldson, E. C. (2015), *Petrophysics: Theory and Practice of Measuring Reservoir Rock and Fluid Transport Properties*, 4th ed., Gulf Professional Publishing — تخلخل، تراوایی و آزمایش‌ها.
-- IUPAC Gold Book — اصطلاحات ترشوندگی و کشش بین‌سطحی؛ برای نسخه نهایی باید مدخل‌های دقیق و تاریخ دسترسی ثبت شود.
-
-
 ## A6. توزیع اندازه گلوگاه‌ها
 
 تفسیر توزیع اندازه گلوگاه و ارتباط آن با جریان باید با توجه به روش اندازه‌گیری و ساختار شبکه منفذی انجام شود؛ روش‌های مختلف لزوماً توزیع‌های معادل تولید نمی‌کنند (Dullien, 1992).
@@ -300,3 +280,16 @@ P_e=\frac{2(0.03)\cos(30^\circ)}{10^{-6}}
 
 ## جایگاه بسته سنگ‌شناسی در بازطراحی اطلس
 طبق تصمیم جدید، محتوای سنگ‌شناسی و پتروگرافی این بسته حذف یا بیش از حد خلاصه نمی‌شود؛ این بخش پایه کامل‌تر اطلس باقی می‌ماند. مباحث عمومی زمین‌شناسی و تکتونیک در سایر جلدها فشرده می‌شوند تا مسیر آموزش زودتر به Fault Seal برسد. ترتیب مباحث کاربردی بعدی در [برنامه متمرکز اطلس Fault Seal](GEOSCAN3D_FAULT_SEAL_FOCUSED_ATLAS_PLAN_FA.md) ثبت شده است. بخش A همچنان نیازمند رفع موارد باز پذیرش خود است و این تصمیم به معنی تأیید نهایی آن نیست.
+
+## منابع و مراجع
+
+### الف) منابع فارسی
+- تاکر، موریس ای. (۱۳۹۳). *سنگ‌شناسی رسوبی*. ترجمه سیدرضا موسوی‌حرمی و اسدالله محبوبی، چاپ یازدهم، جهاد دانشگاهی واحد مشهد، ۴۹۳ ص. شابک: 978-964-324-060-8.
+- شرفی، محمود؛ موسوی، سیدرضا؛ محبوبی، اسدالله؛ و جعفرزاده، مهدی. (۱۳۹۷). پتروگرافی و ژئوشیمی ماسه‌سنگ‌های سازند جیرود در البرز مرکزی، کاربرد در تعیین خاستگاه و جایگاه زمین‌ساختی. *رسوب‌شناسی کاربردی*، پیاپی ۱۲، صص. ۱–۲۴. [رکورد فهرست نشریه](https://www.magiran.com/volume/150318).
+
+### ب) منابع لاتین
+- Bear, J. (1972). *Dynamics of Fluids in Porous Media*. Elsevier.
+- Bonto, M., et al. (2021). Review of caprock and fault seal behaviour. *Earth-Science Reviews*. https://backend.orbit.dtu.dk/ws/portalfiles/portal/264095498/1_s2.0_S0012825221003275_main.pdf
+- Bradford, S. A., & Leij, F. J. (1996). Predicting two- and three-fluid capillary pressure–saturation relationships of porous media with fractional wettability. *Water Resources Research, 32*(2), 251–259. https://doi.org/10.1029/95WR03239
+- Dullien, F. A. L. (1992). *Porous Media: Fluid Transport and Pore Structure* (2nd ed.). Academic Press.
+- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
