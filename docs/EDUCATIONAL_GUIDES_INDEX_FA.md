@@ -55,3 +55,17 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - «ذکرشده در گفت‌وگو»، «ثبت‌شده در سند»، «پیاده‌سازی‌شده در سورس»، «build موفق» و «آزمون‌شده با داده واقعی» وضعیت‌های جداگانه‌اند.
 - شماره نسخه‌های 2.9.85، 2.9.87 و 2.9.88 که در خلاصه‌های قبلی آمده‌اند تا زمان تطبیق با commit و artifact متناظر، تاریخچه تأییدنشده محسوب می‌شوند.
 - شاخه `main` در این مرحله نباید تغییر کند؛ همه اصلاحات مستندات در `GeoScan-Development` ثبت می‌شوند.
+
+## اطلس شکل‌های آموزشی — تحلیل گسل و تکتونیک
+
+چهار شکل برداری شماتیک به مجموعه اضافه و در راهنماهای مرتبط ارجاع داده شدند:
+
+| شکل | فایل SVG | موضوع |
+|---|---|---|
+| ۱ | [fault_juxtaposition_allan.svg](figures/fault_juxtaposition_allan.svg) | جابه‌جایی لایه‌ها و juxtaposition/Allan |
+| ۲ | [fault_seal_leakage_concept.svg](figures/fault_seal_leakage_concept.svg) | مقایسه فشار شناوری و فشار ورود موئینه |
+| ۳ | [mohr_coulomb_fault_reactivation.svg](figures/mohr_coulomb_fault_reactivation.svg) | دایره موهر و پوش شکست موهر–کولمب |
+| ۴ | [monte_carlo_uncertainty_workflow.svg](figures/monte_carlo_uncertainty_workflow.svg) | گردش‌کار انتشار عدم‌قطعیت Monte Carlo |
+
+تمام شکل‌ها شماتیک مفهومی‌اند، نه داده واقعی یا خروجی اجرایی. نسخه SVG قابل‌ویرایش است. توضیح علمی، محدودیت تفسیر و کاربرد هر شکل در جلد علمی و راهنمای عملی درج شده است.
+
