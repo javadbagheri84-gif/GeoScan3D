@@ -26,21 +26,21 @@ jobs:
       - name: Install SVG validation, rendering tools and Persian fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y fontconfig fonts-noto-core fonts-noto-extra
+          sudo apt-get install -y fontconfig fonts-noto-core fonts-noto-extra librsvg2-bin
           fc-cache -f
           python -m pip install --upgrade pip
-          python -m pip install lxml cairosvg
+          python -m pip install lxml
           echo "Persian-capable fonts:"
           fc-list :lang=fa family | sort -u | head -20
 
-      - name: Parse, audit and render all educational SVGs
+      - name: Parse, audit and render all educational SVGs with librsvg/Pango
         run: |
           set -euo pipefail
           mkdir -p build/svg-render
           python - <<'PY'
           from pathlib import Path
           from lxml import etree
-          import cairosvg
+          import subprocess
           files = sorted(Path("docs/figures").glob("*.svg"))
           if not files:
               raise SystemExit("No SVG files found")
@@ -56,7 +56,7 @@ jobs:
                       if key.endswith("href") and (value.startswith("http:") or value.startswith("https:")):
                           raise SystemExit(f"{path}: external href is not allowed: {value}")
               out = Path("build/svg-render") / (path.stem + ".png")
-              cairosvg.svg2png(url=str(path), write_to=str(out), output_width=1600)
+              subprocess.run(["rsvg-convert", "-w", "1600", "-o", str(out), str(path)], check=True)
               if not out.exists() or out.stat().st_size < 100:
                   raise SystemExit(f"{path}: rendered PNG missing or unexpectedly small")
               print(f"PASS {path}: XML valid; rendered {out} ({out.stat().st_size} bytes)")
