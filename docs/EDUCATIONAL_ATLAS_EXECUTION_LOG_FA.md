@@ -1,3 +1,18 @@
+## آخرین checkpoint — اصلاح فونت monospace و بازآزمایی PDF ریسک گسل — ۲۷ دسامبر ۲۰۲۶
+
+**دستور دقیق ادامه بعدی:** ابتدا همین checkpoint و وضعیت شاخه `GeoScan-Development` را بخوان. آخرین اصلاح workflow با commit `df41944234e761dd72d70486e14ce85af2cbb756` ثبت شده و باید run جدید ناشی از این commit را شناسایی و job «Generate and publish Persian Word and PDF guides» را تا پایان دنبال کنی. خطای اجرای قبلی `52105106307` این بود که Polyglossia برای `Noto Sans Mono` تعریف `\\arabicfonttt` می‌خواست؛ در `.github/workflows/build.yml` اکنون `\\arabicfonttt` و `\\persianfonttt` به Noto Naskh Arabic متصل شده‌اند. فایل workflow پس از commit دوباره fetch شده و content SHA برابر `c31aabd4dd3b4f3bbe11968d5c0e0cb79e1ddfe1` و وجود هر دو تعریف تأیید شده است.
+
+اجرای `52105144557` روی commit قدیمی `d36eb41d364990cb2a23dd6dfa38eb3266ebc4fd` هنگام ثبت این checkpoint هنوز در حال اجرا بود و از اصلاح monospace جدید برخوردار نیست؛ اگر به خطای قبلی رسید، آن را خروجی نهایی محسوب نکن. فقط اجرای دارای commit `df41944234e761dd72d70486e14ce85af2cbb756` یا جدیدتر را معیار آزمون قرار بده. پس از موفقیت job، artifact چهار فایل DOCX/PDF دو جلد را دریافت کن؛ هر دو PDF را از نظر متن فارسی، حروف پیوسته، RTL، لاتین/نمادها، فرمول و صفحه‌آرایی تصویری بررسی کن. سپس فایل‌های منتشرشده در `docs/generated/` را از شاخه توسعه دریافت و با artifact همان run تطبیق بده. تا پایان این کنترل‌ها PDF نهایی اعلام نشود. فقط Word/PDF تحویل بده و APK را ارسال نکن؛ شاخه main را تغییر نده.
+
+### وضعیت واقعی آخرین آزمون
+- اجرای `52105106307` با وجود موفقیت نصب فونت‌ها، در مرحله تولید PDF شکست خورد: Polyglossia پیام داد فونت monospace یعنی Noto Sans Mono اسکریپت Arabic ندارد و `\\arabicfonttt` باید تعریف شود. مرحله انتشار و upload artifact اجرا نشد.
+- اجرای `52105144557` در زمان ثبت هنوز job راهنما را اجرا می‌کرد، اما روی commit قدیمی‌تر است و اصلاح monospace جدید را ندارد.
+- اصلاح workflow در commit `df41944234e761dd72d70486e14ce85af2cbb756` انجام شد: تعریف `\\arabicfonttt` و `\\persianfonttt` با Noto Naskh Arabic به preamble اضافه شد.
+- workflow بعد از commit دوباره fetch شد؛ SHA محتوا `c31aabd4dd3b4f3bbe11968d5c0e0cb79e1ddfe1` تأیید و حضور هر دو تعریف کنترل شد.
+- اجرای تازه ناشی از commit اصلاح باید در ادامه پیدا و دنبال شود؛ هنوز هیچ PDFی با این اصلاح تولید یا بازبینی نشده است.
+
+---
+
 ## آخرین checkpoint — تولید Word/PDF تحلیل ریسک گسل — ۲۷ دسامبر ۲۰۲۶
 
 **دستور دقیق ادامه بعدی:** جدیدترین اجرای workflow روی شاخه `GeoScan-Development` را با head commit این checkpoint شناسایی کن و job «Generate and publish Persian Word and PDF guides» را تا پایان دنبال کن. چهار فایل موردنیاز کاربر فقط شامل DOCX و PDF دو جلد تحلیل ریسک گسل است؛ APK را تحویل نده. اگر job موفق شد، artifact را دانلود کن، چهار فایل را کنترل کن، PDF هر دو جلد را از نظر نمایش فارسی/لاتین، RTL، فرمول و صفحه‌آرایی تصویری بازبینی کن، سپس فایل‌های منتشرشده در `docs/generated/` را از GitHub دوباره دریافت و با artifact تطبیق بده. اگر خطا داشت، log را بررسی و اصلاح کن. تا زمان تأیید تصویری، PDF نهایی اعلام نشود.
