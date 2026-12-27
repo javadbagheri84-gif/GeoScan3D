@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">Gamma Ray to Vshale to Shale Gouge Ratio Workflow</title>
+<desc id="desc">Schematic three-panel log workflow showing gamma ray endpoints and normalization, conversion to Vshale, and an illustrative SGR profile calculated over a displacement window.</desc>
+<rect width="1200" height="780" fill="#f7f9fc"/>
+<text x="48" y="52" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#162b43">GR → Vshale → SGR WORKFLOW</text>
+<text x="48" y="82" font-family="Arial,sans-serif" font-size="16" fill="#526579">SCHEMATIC LOG PANEL • Select endpoints and equations using local calibration</text>
+<g fill="#fff" stroke="#9aaabd" stroke-width="2">
+<rect x="48" y="112" width="350" height="570" rx="12"/><rect x="425" y="112" width="350" height="570" rx="12"/><rect x="802" y="112" width="350" height="570" rx="12"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#162b43" font-weight="700" font-size="19">
+<text x="72" y="150">1. GAMMA RAY (GR)</text><text x="449" y="150">2. Vshale</text><text x="826" y="150">3. SGR ALONG FAULT</text>
+</g>
+<g stroke="#d7dee7" stroke-width="1">
+<path d="M95 200V610 M160 200V610 M225 200V610 M290 200V610 M335 200V610"/>
+<path d="M470 200V610 M535 200V610 M600 200V610 M665 200V610 M730 200V610"/>
+<path d="M850 200V610 M915 200V610 M980 200V610 M1045 200V610 M1110 200V610"/>
+<path d="M75 250H370 M75 350H370 M75 450H370 M75 550H370"/>
+<path d="M450 250H747 M450 350H747 M450 450H747 M450 550H747"/>
+<path d="M827 250H1125 M827 350H1125 M827 450H1125 M827 550H1125"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#526579">
+<text x="78" y="185">GR API</text><text x="452" y="185">Vshale fraction</text><text x="829" y="185">SGR (%)</text>
+<text x="80" y="635">Depth ↓</text><text x="455" y="635">Depth ↓</text><text x="832" y="635">Fault position / segment →</text>
+</g>
+<path d="M110 210 L130 245 L155 275 L145 315 L205 345 L230 385 L180 420 L160 465 L240 505 L255 545 L220 590" fill="none" stroke="#1b6f9c" stroke-width="4"/>
+<path d="M290 200V610" stroke="#b42318" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M105 200V610" stroke="#159455" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="98" y="665" font-family="Arial,sans-serif" font-size="12" fill="#159455">GRclean</text><text x="270" y="665" font-family="Arial,sans-serif" font-size="12" fill="#b42318">GRshale</text>
+<path d="M490 210 L505 245 L520 275 L515 315 L560 345 L585 385 L545 420 L530 465 L590 505 L600 545 L575 590" fill="none" stroke="#159455" stroke-width="4"/>
+<path d="M480 200V610 M710 200V610" stroke="#7d8da0" stroke-width="2"/>
+<text x="475" y="665" font-family="Arial,sans-serif" font-size="12" fill="#526579">0</text><text x="705" y="665" font-family="Arial,sans-serif" font-size="12" fill="#526579">1</text>
+<path d="M875 260 L900 285 L930 310 L955 345 L1000 380 L1025 410 L1065 455 L1080 500 L1100 540" fill="none" stroke="#8a5bb5" stroke-width="4"/>
+<path d="M850 580H1120" stroke="#7d8da0" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#263b53">
+<text x="72" y="710">Normalize IGR = (GRlog − GRclean) / (GRshale − GRclean)</text>
+<text x="449" y="710">Choose linear or nonlinear Vshale transform</text>
+<text x="826" y="710">Weighted shale fraction within displacement window</text>
+</g>
+<rect x="48" y="730" width="1104" height="30" rx="6" fill="#fff1d6" stroke="#d69e36"/>
+<text x="65" y="750" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#805b16">SGR is a model-dependent shale-content indicator — not a universal seal probability or standalone pass/fail threshold.</text>
+</svg>
