@@ -67,7 +67,7 @@ jobs:
       - name: Install document toolchain and Persian fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra librsvg2-bin
+          sudo apt-get install -y pandoc texlive-xetex texlive-lang-arabic fonts-noto-core fonts-noto-extra librsvg2-bin python3-matplotlib
           fc-match "Noto Sans"
           fc-match "Noto Sans Arabic"
           fc-match "Noto Sans Mono"
@@ -81,6 +81,17 @@ jobs:
           for svg in build/guides/figures/*.svg; do
             rsvg-convert --width 1800 --output "${svg%.svg}.png" "$svg"
           done
+          # Generate a broad original atlas (fault kinematics, stereonets, well logs, Allan 2D/3D and uncertainty).
+          python3 docs/figures/generate_fault_atlas.py build/guides/figures
+          # Include only public-domain USGS field photographs, with source credits in Volume 1.
+          curl -L --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/dump_scarp.jpg" -o build/guides/figures/USGS_fault_scarp_1999.jpg
+          curl -L --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/FAULT-SCARP.jpg" -o build/guides/figures/USGS_Hector_Mine_fault_scarp.jpg
+          curl -L --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/trench.jpg" -o build/guides/figures/USGS_Wasatch_fault_trench.jpg
+          curl -L --fail --silent --show-error "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/SEH_Landers_rupture3.JPG" -o build/guides/figures/USGS_Landers_surface_offset.jpg
+          test -s build/guides/figures/USGS_fault_scarp_1999.jpg
+          test -s build/guides/figures/USGS_Hector_Mine_fault_scarp.jpg
+          test -s build/guides/figures/USGS_Wasatch_fault_trench.jpg
+          test -s build/guides/figures/USGS_Landers_surface_offset.jpg
           {
             printf '# جلد دوم: راهنمای نرم‌افزار و آموزش عملی GeoScan3D — تحلیل ریسک گسل\n\n'
             printf '> نسخه آموزشی تجمیعی؛ وضعیت قابلیت‌های نرم‌افزاری باید با سورس و آزمون اجرایی تأیید شود.\n\n'
@@ -224,6 +235,179 @@ jobs:
           10. Tiab, D., & Donaldson, E. C. (2015). *Petrophysics: Theory and Practice of Measuring Reservoir Rock and Fluid Transport Properties*, 4th ed. Gulf Professional Publishing.
           11. Zoback, M. D. (2007). *Reservoir Geomechanics*. Cambridge University Press.
           FIGURES
+
+          # Extend Volume 1 from a small figure appendix into a fault-geology field atlas.
+          cat >> build/guides/Volume1_Scientific_FA.md <<'V1ATLAS'
+
+          ---
+
+          # اطلس تکمیلی جلد اول — هندسه، جنبش‌شناسی، جهت‌سنجی و شواهد میدانی گسل
+
+          شکل‌های V1-14 تا V1-25 شماتیک‌های آموزشی تألیفی GeoScan3D هستند. نمودارهای جهت‌سنجی و لرزه‌ای داده نمونه/ساختگی دارند و نباید به‌عنوان داده واقعی میدان تفسیر شوند.
+
+          ![شکل ۱-۱۴. مقایسه تصویری گسل نرمال، معکوس، امتدادلغز راست‌بر و چپ‌بر](figures/V1_01_fault_kinematic_classes.png)
+
+          *منبع مفهوم: Fossen (2016)؛ Gudmundsson (2012). شماتیک تألیفی GeoScan3D.*
+
+          ![شکل ۱-۱۵. هندسه حرکت امتدادلغز راست‌بر و چپ‌بر در نمای بالا](figures/V1_02_strike_slip_sense.png)
+
+          *منبع مفهوم: Fossen (2016)؛ USGS Faults and Faulting educational material.*
+
+          ![شکل ۱-۱۶. نمایش گسل نزدیک به قائم در نقشه و مقطع](figures/V1_03_vertical_fault_geometry.png)
+
+          *منبع مفهوم: Fossen (2016). شماتیک تألیفی GeoScan3D.*
+
+          ![شکل ۱-۱۷. استریونت نیم‌کره پایین برای نمایش قطب صفحات گسلی](figures/V1_04_fault_orientation_stereonet.png)
+
+          *منبع روش: Fossen (2016)؛ Espinoza, Introduction to Energy Geomechanics, section on stereonets. داده‌های نقاط صرفاً نمونه‌اند.*
+
+          ![شکل ۱-۱۸. نمودار گل‌سرخی راستای گسل‌ها](figures/V1_05_fault_strike_rose.png)
+
+          *منبع روش: Fossen (2016). فراوانی‌ها ساختگی و صرفاً آموزشی‌اند.*
+
+          ![شکل ۱-۱۹. صفحه گسل، خط لغزش و زاویه rake در سطح گسل](figures/V1_06_slickenside_rake.png)
+
+          *منبع مفهوم: Gudmundsson (2012)؛ Fossen (2016).*
+
+          ![شکل ۱-۲۰. معماری زون گسل شامل هسته، زون آسیب و سنگ میزبان](figures/V1_07_fault_zone_architecture.png)
+
+          *منبع مفهوم: Caine, Evans, and Forster (1996)؛ Sibson (1977).*
+
+          ![شکل ۱-۲۱. مقایسه هندسه گسل صفحه‌ای و لیستریک](figures/V1_08_planar_listric_faults.png)
+
+          *منبع مفهوم: Fossen (2016). شماتیک تألیفی GeoScan3D.*
+
+          ![شکل ۱-۲۲. رمپ رله‌ای و اتصال قطعات گسلی](figures/V1_09_relay_ramp.png)
+
+          *منبع مفهوم: Fossen (2016)؛ اصول هندسه linkage در سامانه‌های گسلی.*
+
+          ![شکل ۱-۲۳. مقطع لرزه‌ای مصنوعی برای نمایش جابه‌جایی بازتابگرها در محل گسل](figures/V1_10_synthetic_seismic_fault.png)
+
+          *منبع روش: اصول تفسیر لرزه‌ای ساختاری؛ Fossen (2016). داده مصنوعی است و تصویر لرزه‌ای واقعی نیست.*
+
+          ![شکل ۱-۲۴. پنل نمونه Gamma Ray، Vshale و تفکیک لیتولوژی در چاه](figures/V1_11_gamma_ray_vshale_logs.png)
+
+          *منبع روش: Rider and Kennedy (2011)؛ Tiab and Donaldson (2015). منحنی‌ها داده مصنوعی‌اند.*
+
+          ![شکل ۱-۲۵. راهنمای عکس‌های میدانی گسل و کاربرد شواهد رخنمونی](figures/V1_12_field_photo_guide.png)
+
+          *راهنمای مشاهده؛ عکس‌های مستند و دارای اعتبارنامه در شکل‌های ۱-۲۶ تا ۱-۲۹ آمده‌اند.*
+
+          ## عکس‌های میدانی با مجوز باز
+
+          ![شکل ۱-۲۶. پرتگاه گسلی و جابه‌جایی سطحی؛ عکس USGS](figures/USGS_fault_scarp_1999.jpg)
+
+          *عکس: U.S. Geological Survey, Earthquake Hazards Program (1999), “Fault Scarp”; Public Domain. صفحه منبع: https://www.usgs.gov/media/images/fault-scarp. عکس برای مشاهده شکل رخنمون است؛ اندازه‌گیری زیرسطحی یا کالیبراسیون آب‌بندی نیست.*
+
+          ![شکل ۱-۲۷. پرتگاه گسلی زلزله Hector Mine؛ عکس Ken Hudnut](figures/USGS_Hector_Mine_fault_scarp.jpg)
+
+          *عکس: Ken Hudnut, U.S. Geological Survey, “Fault Scarp” (Hector Mine); Public Domain. صفحه منبع: https://www.usgs.gov/media/images/fault-scarpjpg.*
+
+          ![شکل ۱-۲۸. برش ترانشه‌ای زون گسل و رسوبات مرتبط؛ عکس Rich Briggs](figures/USGS_Wasatch_fault_trench.jpg)
+
+          *عکس: Rich Briggs, U.S. Geological Survey, “Shear Zone and Fault-Scarp-Derived Colluvium”, Wasatch fault zone; Public Domain. صفحه منبع: https://www.usgs.gov/media/images/shear-zone-and-fault-scarp-derived-colluvium.*
+
+          ![شکل ۱-۲۹. جابه‌جایی جاده در گسل Landers؛ عکس Susan E. Hough](figures/USGS_Landers_surface_offset.jpg)
+
+          *عکس: Susan E. Hough, U.S. Geological Survey, “Landers Offset”; Public Domain. صفحه منبع: https://www.usgs.gov/media/images/landers-offset.*
+
+          ## منابع تکمیلی اطلس تصویری جلد اول
+
+          12. Caine, J. S., Evans, J. P., & Forster, C. B. (1996). Fault zone architecture and permeability structure. *Geology*, 24(11), 1025–1028. https://doi.org/10.1130/0091-7613(1996)024<1025:FZAAPS>2.3.CO;2
+          13. Espinoza, D. N. *Introduction to Energy Geomechanics*, section “Stereonets for plotting fault orientation”.
+          14. Fossen, H. (2016). *Structural Geology*, 2nd ed. Cambridge University Press.
+          15. Gudmundsson, A. (2012). Field analysis of faults. In *Rock Fractures in Geological Processes*. Cambridge University Press.
+          16. Rider, M., & Kennedy, M. (2011). *The Geological Interpretation of Well Logs*, 3rd ed. Rider-French Consulting.
+          17. Sibson, R. H. (1977). Fault rocks and fault mechanisms. *Journal of the Geological Society*, 133, 191–213. https://doi.org/10.1144/gsjgs.133.3.0191
+          18. U.S. Geological Survey. Fault-scarp, fault-trench and surface-offset photographs; each image credited individually above as Public Domain.
+
+          V1ATLAS
+
+          # Extend Volume 2 with well-log calibration, paired-well comparisons, 2D/3D juxtaposition and uncertainty figures.
+          cat >> build/guides/Volume2_Practical_FA.md <<'V2ATLAS'
+
+          ---
+
+          # اطلس تکمیلی جلد دوم — کالیبراسیون چاه، juxtaposition دوبعدی/سه‌بعدی و مونت‌کارلو
+
+          **یادداشت داده:** تمام منحنی‌ها، مقادیر، نقاط کالیبراسیون، توزیع‌ها و سطوح عددی در شکل‌های V2-14 تا V2-29 داده‌های ساختگی/آموزشی هستند؛ آن‌ها نمونه میدان، کالیبراسیون واقعی حوضه یا خروجی محاسبات GeoScan3D نیستند. برای کاربرد واقعی باید داده چاه، لرزه‌ای، فشار و عدم‌قطعیت همان پروژه جایگزین شوند.
+
+          ![شکل ۲-۱۴. نرمال‌سازی Gamma Ray و تبدیل Vshale با کنترل GRmin و GRmax](figures/V2_01_GR_Vshale_calibration.png)
+
+          *منبع روش: Rider and Kennedy (2011)؛ Yielding et al. (1997). منحنی‌ها ساختگی‌اند.*
+
+          ![شکل ۲-۱۵. مقایسه دو چاه در دو سوی گسل و همبستگی واحدهای چینه‌ای](figures/V2_02_two_well_fault_correlation.png)
+
+          *منبع روش: Allan (1989)؛ AAPG Wiki, Fault seal analysis for reservoir development. مثال مفهومی با دو ستون چاه ساختگی.*
+
+          ![شکل ۲-۱۶. کنترل تطبیق عمقی و QC لاگ پیش از مقایسه دو سوی گسل](figures/V2_03_depth_match_QC.png)
+
+          *منبع روش: اصول petrophysical well-log QC؛ Rider and Kennedy (2011). داده‌ها ساختگی‌اند.*
+
+          ![شکل ۲-۱۷. ستون‌های چینه‌ای فرادیواره و فرودیواره به‌عنوان ورودی SGR](figures/V2_04_SGR_stratigraphic_inputs.png)
+
+          *منبع روش: Yielding, Freeman, and Needham (1997, 2002). نمایش ساده‌شده و تألیفی.*
+
+          ![شکل ۲-۱۸. پنجره انتگرال‌گیری Vshale در بازه جابه‌جایی برای محاسبه SGR](figures/V2_05_SGR_integration_window.png)
+
+          *منبع روش: Yielding et al. (1997, 2002). نمودار Vshale ساختگی است؛ الگوریتم نهایی باید با تعریف stratigraphic mixing و throw مدل تطبیق یابد.*
+
+          ![شکل ۲-۱۹. دیاگرام Allan دوبعدی و نمایش نواحی تماس چینه‌ای در امتداد گسل](figures/V2_06_Allan_2D.png)
+
+          *منبع مفهوم: Allan (1989)؛ Yielding et al. (1997)؛ AAPG Wiki, Fault seal analysis for reservoir development.*
+
+          ![شکل ۲-۲۰. سطح سه‌بعدی گسل و لکه‌های تماس چینه‌ای روی سطح](figures/V2_07_Allan_3D_fault_surface.png)
+
+          *منبع مفهوم: Allan (1989)؛ Integrated Fault Seal Analysis (Geological Society, 2020). سطح و داده‌ها شماتیک‌اند.*
+
+          ![شکل ۲-۲۱. مدل سه‌بعدی سطح گسل، افق‌های جابه‌جا شده و شبکه سلولی](figures/V2_08_3D_fault_grid.png)
+
+          *منبع روش: Fossen (2016)؛ Integrated Fault Seal Analysis (2020). مدل عددی ساختگی و آموزشی است.*
+
+          ![شکل ۲-۲۲. چهار حالت نمونه تماس ماسه–ماسه، ماسه–شیل، شیل–ماسه و شیل–شیل](figures/V2_09_juxtaposition_examples.png)
+
+          *منبع مفهوم: Allan (1989)؛ AAPG Wiki, Fault seal analysis for reservoir development. دیاگرام تألیفی.*
+
+          ![شکل ۲-۲۳. تغییرات جابه‌جایی گسل در امتداد و شیب سطح گسل](figures/V2_10_fault_throw_distribution.png)
+
+          *منبع روش: Fossen (2016)؛ Yielding et al. (1997). میدان مقادیر ساختگی است.*
+
+          ![شکل ۲-۲۴. نمودار کالیبراسیون نمونه SGR در برابر فشار شناوری/ظرفیت نگهداشت](figures/V2_11_SGR_pressure_calibration.png)
+
+          *منبع روش: Yielding (2002)؛ Yielding et al. (2010), Fault seal calibration. نقاط و خط روند صرفاً ساختگی‌اند و نباید برای آستانه‌گذاری استفاده شوند.*
+
+          ![شکل ۲-۲۵. مقایسه مفهومی فشار موئینه سنگ گسل و سنگ مخزن](figures/V2_12_capillary_entry_comparison.png)
+
+          *منبع مفهوم: Leverett (1941)؛ Schowalter (1979). منحنی‌ها شماتیک‌اند و نیازمند کالیبراسیون آزمایشگاهی‌اند.*
+
+          ![شکل ۲-۲۶. نمونه‌گیری مونت‌کارلو از فشار ورود، فشار شناوری و خروجی seal/leak](figures/V2_13_monte_carlo_inputs_outputs.png)
+
+          *منبع روش: Saltelli et al. (2008). همه نمونه‌ها و احتمال‌های ترسیم‌شده ساختگی‌اند.*
+
+          ![شکل ۲-۲۷. رتبه‌بندی حساسیت ورودی‌ها به روش نمودار tornado](figures/V2_14_fault_seal_sensitivity.png)
+
+          *منبع روش: Saltelli et al. (2008). ضرایب صرفاً نمونه آموزشی‌اند.*
+
+          ![شکل ۲-۲۸. نقشه مکانی عدم‌قطعیت روی سطح گسل](figures/V2_15_fault_surface_uncertainty_map.png)
+
+          *منبع روش: Saltelli et al. (2008)؛ چارچوب مکانی تألیفی GeoScan3D. مقادیر ساختگی‌اند.*
+
+          ![شکل ۲-۲۹. مقایسه توزیع SGR و تابع توزیع تجمعی تجربی دو سناریو](figures/V2_16_SGR_scenario_comparison.png)
+
+          *منبع روش: Yielding (2002)؛ Saltelli et al. (2008). داده‌های دو سناریو ساختگی‌اند.*
+
+          ## منابع تکمیلی اطلس تصویری جلد دوم
+
+          9. AAPG Wiki. Fault seal analysis for reservoir development. https://wiki.aapg.org/Fault_seal_analysis_for_reservoir_development
+          10. Allan, U. S. (1989). Model for hydrocarbon migration and entrapment within faulted structures. *AAPG Bulletin*, 73, 803–811.
+          11. Geological Society of London (2020). Integrated Fault Seal Analysis: An Introduction. https://doi.org/10.1144/SP496-2019-12
+          12. Rider, M., & Kennedy, M. (2011). *The Geological Interpretation of Well Logs*, 3rd ed. Rider-French Consulting.
+          13. Saltelli, A., et al. (2008). *Global Sensitivity Analysis: The Primer*. Wiley.
+          14. Yielding, G. (2002). Shale Gouge Ratio — calibration by geohistory. *Norwegian Petroleum Society Special Publications*, 11, 1–15. https://doi.org/10.1016/S0928-8937(02)80003-0
+          15. Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative fault seal prediction. *AAPG Bulletin*, 81(6), 897–917. https://doi.org/10.1306/522B498D-1727-11D7-8645000102C1865D
+          16. Yielding, G., et al. (2010). Fault seal calibration: A brief review. *Geological Society, London, Special Publications*, 347, 243–255. https://doi.org/10.1144/SP347.14
+
+          V2ATLAS
 
       - name: Generate Word and PDF for both volumes
         run: |
