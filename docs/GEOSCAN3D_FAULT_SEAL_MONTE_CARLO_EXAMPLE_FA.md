@@ -130,26 +130,6 @@ for name, x in [("Pe",pe),("delta_rho",drho),("h",h)]:
 ## 9. ارتباط با مرحله بعد
 گام بعدی: تولید histogram و CDF واقعی از همین realizationها، بررسی همگرایی P10/P50/P90 در Nهای افزایشی و چند seed، سپس طراحی تحلیل حساسیت مناسب برای ورودی‌های وابسته. هم‌زمان شکل‌های FS06 و FS07 باید با XML parser و renderer کنترل شوند. تا قبل از دریافت داده واقعی و کالیبراسیون، هیچ خروجی به‌عنوان احتمال seal/leak گزارش نشود.
 
-## منابع و مراجع
-
-### الف) منابع فارسی
-- موسوی، مهدی؛ فرهادی، علی؛ آذربخت، علیرضا؛ و زعفرانی، حمید. (۱۳۹۵). مطالعه تأثیر لحاظ عدم‌قطعیت‌های عمق رخدادها در نتایج تحلیل خطر لرزه‌ای احتمالاتی. *مجله مهندسی عمران شریف*، سال ۳۲، شماره ۲، صص. ۱۱۱–۱۱۸. [رکورد مقاله](https://www.magiran.com/paper/1603512). **دامنه استناد:** مثال کاربرد عمومی مونت‌کارلو در تحلیل عدم‌قطعیت؛ نه Fault Seal.
-- شفیعی، مجتبی؛ قهرمان، بیژن؛ و ثقفیان، بهرام. (۱۳۹۸). مروری بر مفاهیم مدل‌سازی هیدرولوژی: بخش دوم، مبانی تحلیل عدم‌قطعیت. *آب و توسعه پایدار*، سال ۶، شماره ۱ (پیاپی ۱۲)، صص. ۳۵–۴۰. [رکورد مقاله](https://www.magiran.com/paper/2056560). **دامنه استناد:** مفاهیم عمومی عدم‌قطعیت و واسنجی؛ نه کالیبراسیون زمین‌شناسی گسل.
-
-### ب) منابع لاتین
-- IEAGHG. (2021). *Towards Improved Guidelines for Cost Evaluation of Carbon Capture and Storage*. https://ieaghg.org/publications/2021-TR05%20White%20Paper%20Towards%20improved%20guidelines%20for%20cost%20evaluation%20of%20carbon%20capture%20and%20storage.pdf
-- Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative fault seal prediction. *AAPG Bulletin*. https://nuwiki.aapg.org/Shale_gouge_ratio
-- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
-- Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis. (2024). *Journal of Structural Geology*. https://doi.org/10.1016/j.jsg.2024.105158
-- Uncertainty in fault seal parameters: implications for CO₂ column height retention and storage capacity in geological CO₂ storage projects. (2019). *Solid Earth, 10*, 951–??? https://se.copernicus.org/articles/10/951/2019/se-10-951-2019.html. **مشخصات صفحات/نویسندگان نیازمند تکمیل از صفحه مقاله است.**
-
-## منابع روش‌شناختی
-- Yielding, G., Freeman, B. & Needham, D.T. (1997), *Quantitative fault seal prediction*, AAPG Bulletin — تعریف SGR به‌صورت سهم شیل در پنجره لغزش: https://nuwiki.aapg.org/Shale_gouge_ratio
-- *Uncertainty in fault seal parameters: implications for CO₂ column height retention and storage capacity in geological CO₂ storage projects* (2019), Solid Earth — رابطه SGR و محدودیت الگوریتم در نمایش پیچیدگی واقعی سنگ گسل: https://se.copernicus.org/articles/10/951/2019/se-10-951-2019.html
-- *Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis* (2024), Journal of Structural Geology — اثر عدم‌قطعیت هندسه و پارامترهای مشتق‌شده: https://doi.org/10.1016/j.jsg.2024.105158
-- IEAGHG (2021), *Towards improved guidelines for cost evaluation of carbon capture and storage* — توضیح ساختار وابستگی/copula و هشدار درباره توزیع‌های ورودی نامطمئن: https://ieaghg.org/publications/2021-TR05%20White%20Paper%20Towards%20improved%20guidelines%20for%20cost%20evaluation%20of%20carbon%20capture%20and%20storage.pdf
-
-
 ## 10. نمودارهای توزیع و آزمون پایداری عددی
 دو نمودار از همان ۲۰٬۰۰۰ realization و همان seed تولید و به مخزن افزوده شدند:
 - [FS08 — هیستوگرام SGR](figures/FS08_SGR_histogram.svg): هیستوگرام ۳۲ بازه‌ای با چگالی نرمال‌شده.
@@ -174,3 +154,16 @@ for name, x in [("Pe",pe),("delta_rho",drho),("h",h)]:
 
 ## 11. پیوند به تحلیل حساسیت وابستگی‌پذیر
 تحلیل حساسیت با Shapley effects و نمونه‌گیری شرطی در Gaussian copula در سند [تحلیل حساسیت وابستگی‌پذیر و Shapley](GEOSCAN3D_FAULT_SEAL_SENSITIVITY_DEPENDENT_FA.md) آمده است. سهم‌های تقریبی واریانس SGR: throw=48.34%، GRclean=22.42% و GRshale=29.24%؛ این اعداد فقط برای مدل فرضی و توزیع مشترک مفروض‌اند.
+
+## منابع و مراجع
+
+### الف) منابع فارسی
+- موسوی، مهدی؛ فرهادی، علی؛ آذربخت، علیرضا؛ و زعفرانی، حمید. (۱۳۹۵). مطالعه تأثیر لحاظ عدم‌قطعیت‌های عمق رخدادها در نتایج تحلیل خطر لرزه‌ای احتمالاتی. *مجله مهندسی عمران شریف*، سال ۳۲، شماره ۲، صص. ۱۱۱–۱۱۸. [رکورد مقاله](https://www.magiran.com/paper/1603512). **دامنه استناد:** مثال کاربرد عمومی مونت‌کارلو در تحلیل عدم‌قطعیت؛ نه Fault Seal.
+- شفیعی، مجتبی؛ قهرمان، بیژن؛ و ثقفیان، بهرام. (۱۳۹۸). مروری بر مفاهیم مدل‌سازی هیدرولوژی: بخش دوم، مبانی تحلیل عدم‌قطعیت. *آب و توسعه پایدار*، سال ۶، شماره ۱ (پیاپی ۱۲)، صص. ۳۵–۴۰. [رکورد مقاله](https://www.magiran.com/paper/2056560). **دامنه استناد:** مفاهیم عمومی عدم‌قطعیت و واسنجی؛ نه کالیبراسیون زمین‌شناسی گسل.
+
+### ب) منابع لاتین
+- IEAGHG. (2021). *Towards Improved Guidelines for Cost Evaluation of Carbon Capture and Storage*. https://ieaghg.org/publications/2021-TR05%20White%20Paper%20Towards%20improved%20guidelines%20for%20cost%20evaluation%20of%20carbon%20capture%20and%20storage.pdf
+- Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative fault seal prediction. *AAPG Bulletin*. https://nuwiki.aapg.org/Shale_gouge_ratio
+- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
+- Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis. (2024). *Journal of Structural Geology*. https://doi.org/10.1016/j.jsg.2024.105158
+- Uncertainty in fault seal parameters: implications for CO₂ column height retention and storage capacity in geological CO₂ storage projects. (2019). *Solid Earth, 10*, 951–??? https://se.copernicus.org/articles/10/951/2019/se-10-951-2019.html. **مشخصات صفحات/نویسندگان نیازمند تکمیل از صفحه مقاله است.**
