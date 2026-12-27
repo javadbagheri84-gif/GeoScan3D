@@ -513,3 +513,12 @@ Monte Carlo روشی برای انتشار عدم‌قطعیت ورودی‌ها
 در یک مثال آموزشی، می‌توان cut-offهای گسل، Vshale و GR endpoints را به‌صورت سناریوهای عدم‌قطعیت تعریف کرد؛ سپس در هر تکرار SGR را محاسبه و با Pe کالیبره‌شده و فشار شناوری مقایسه کرد. تا زمانی که داده‌های واقعی و کالیبراسیون وارد نشده‌اند، هیچ درصد احتمال seal/leak یا P10/P50/P90 عددی گزارش نمی‌شود.
 
 **مرز استنتاج:** Monte Carlo عدم‌قطعیت ورودی‌ها را انتشار می‌دهد؛ خطای مفهومی مدل، داده‌های سوگیرانه، سازوکار ناشناخته، شکستگی‌های ثبت‌نشده یا فرض‌های نادرست را خودبه‌خود اصلاح نمی‌کند. خروجی احتمالاتی تنها به اندازه کیفیت مدل، داده و تعریف رخداد قابل اتکاست.
+
+
+### منابع منتخب و مبنای روش‌شناختی فصل ۱۶
+- Yielding et al. (2020), *Integrated Fault Seal Analysis: An Introduction*, Geological Society of London: https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction — چالش‌های کالیبراسیون و مدیریت عدم‌قطعیت در تلفیق Fault Seal.
+- Bretan & Yielding (2005), *Using Buoyancy Pressure Profiles to Assess Uncertainty in Fault Seal Calibration*: https://doi.org/10.1306/1060762H23167 — عدم‌قطعیت ورودی‌هایی مانند Vclay و معیار شکست آب‌بندی.
+- *Uncertainty Modelling in Fault Analysis* (2018), Petroleum Experts: https://www.petex.com/media/2716/2018-apr_uncertainty-modelling.pdf — انتشار عدم‌قطعیت cut-off و Vshale در سناریوهای SGR/SSF.
+- *Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis* (2024), Journal of Structural Geology: https://doi.org/10.1016/j.jsg.2024.105158 — اثر عدم‌قطعیت تفسیر هندسه گسل بر پارامترهای مشتق‌شده.
+- AAPG Wiki, *Limitations of quantitative fault seal analysis*: https://wiki.aapg.org/index.php?mobileaction=toggle_view_desktop&title=Limitations_of_quantitative_fault_seal_analysis — ضرورت کالیبراسیون آستانه SGR برای حوضه/داده مربوط و محدودیت تعمیم.
+- AAPG Wiki, *Fault seal quantitative prediction*: https://wiki.aapg.org/Fault_seal_quantitative_prediction%3A_shale_smear_factor%2C_shale_gouge_ratio%2C_and_smear_gouge_ratio — تعریف و مبنای محاسبه SGR.
