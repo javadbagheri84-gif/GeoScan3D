@@ -155,3 +155,9 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - [راهنمای گزارش Fault Seal، بخش ۱۵](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): Pc، Pe، drainage/imbibition، hysteresis، فشار شناوری، داده آزمایشگاهی و تبدیل MICP.
 - [شکل FS06 — فشار موئینه و Fault Seal](figures/FS06_capillary_pressure_fault_seal.svg).
 - وضعیت: فایل در شاخه توسعه ایجاد شده؛ parser XML و رندر تصویری هنوز انجام نشده است. منحنی‌ها شماتیک‌اند.
+
+
+### محتوای تولیدشده Fault Seal — Monte Carlo
+- [راهنمای گزارش Fault Seal، بخش ۱۶](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): عدم‌قطعیت هندسی/چینه‌ای/پتروفیزیکی، وابستگی ورودی‌ها، realization، معیار پاسخ، همگرایی، صدک‌ها، حساسیت و کالیبراسیون.
+- [شکل FS07 — گردش‌کار Monte Carlo](figures/FS07_fault_seal_monte_carlo_workflow.svg).
+- وضعیت: چارچوب روش‌شناختی مستند شده؛ هیچ اجرای عددی، احتمال seal/leak یا قابلیت نرم‌افزاری ادعا نشده است.
