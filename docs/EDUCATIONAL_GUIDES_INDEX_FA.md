@@ -137,3 +137,9 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - [راهنمای گزارش Fault Seal، بخش ۱۲](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): روش نمونه‌برداری سطح، ساخت پنل Allan، تفسیر تماس‌ها و محدودیت استنتاج.
 - [شکل FS03 — پنل Juxtaposition/Allan](figures/FS03_fault_juxtaposition_allan.svg).
 - وضعیت: فایل در شاخه توسعه ایجاد شده؛ اعتبارسنجی XML با parser و رندر تصویری هنوز انجام نشده است. شکل شماتیک آموزشی است.
+
+
+### محتوای تولیدشده Fault Seal — GR/Vshale/SGR
+- [راهنمای گزارش Fault Seal، بخش ۱۳](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): QC لاگ، IGR، تبدیل‌های Vshale، فرمول/پنجره SGR و محدودیت تفسیر.
+- [شکل FS04 — GR→Vshale→SGR](figures/FS04_GR_Vshale_SGR_workflow.svg).
+- وضعیت: فایل در شاخه توسعه ایجاد شده؛ parser XML و رندر تصویری هنوز انجام نشده است. نمودار شماتیک آموزشی است.
