@@ -196,3 +196,7 @@ Fault Seal، مکانیک بازفعال‌شدن، ریسک عملیاتی و P
 
 ## ارزیابی فشار موئینه
 پس از تعیین سازوکارهای محتمل، Pc و فشار محرک شناوری را طبق بخش ۱۵ [راهنمای گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) مقایسه کنید. [شکل FS06](figures/FS06_capillary_pressure_fault_seal.svg) شماتیک مفهومی Pc–Sw و رابطه Pe با فشار شناوری است. نوع آزمایش، جفت سیال، ترشوندگی، شرایط مخزن و عدم‌قطعیت باید ثبت شوند؛ MICP بدون تبدیل مستند معادل Pc آب–نفت/گاز نیست.
+
+
+## تحلیل عدم‌قطعیت Fault Seal با Monte Carlo
+پس از تکمیل هندسه، juxtaposition، Vshale/SGR و Pc، چارچوب بخش ۱۶ [راهنمای گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) اجرا شود. [شکل FS07](figures/FS07_fault_seal_monte_carlo_workflow.svg) زنجیره realization را نشان می‌دهد. cut-off، throw، لایه‌بندی و Vshale باید در یک realization هندسی سازگار باشند؛ SGR از ورودی‌های پایه مشتق شود و مستقل نمونه‌گیری نشود. معیار پاسخ پیش از اجرا تعریف و seed، نسخه داده، توزیع‌ها، ماتریس وابستگی، N و realizationهای ردشده ثبت شوند. بدون کالیبراسیون مستقل، فراوانی سناریوها احتمال واقعی seal/leak نامیده نشود.
