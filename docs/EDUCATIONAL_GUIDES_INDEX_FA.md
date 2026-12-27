@@ -149,3 +149,9 @@ Word/PDF باید از همین فایل‌های Markdown تولید شوند،
 - [راهنمای گزارش Fault Seal، بخش ۱۴](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): مقایسه سازوکارها، شواهد مستقیم، آزمون‌های ترجیحی و محدودیت استنتاج.
 - [شکل FS05 — مقایسه سازوکارهای آب‌بندی و نشت](figures/FS05_fault_seal_leak_mechanisms.svg).
 - وضعیت: فایل در شاخه توسعه ایجاد شده؛ parser XML و رندر تصویری هنوز انجام نشده است. شکل مفهومی و شماتیک است.
+
+
+### محتوای تولیدشده Fault Seal — فشار موئینه
+- [راهنمای گزارش Fault Seal، بخش ۱۵](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md): Pc، Pe، drainage/imbibition، hysteresis، فشار شناوری، داده آزمایشگاهی و تبدیل MICP.
+- [شکل FS06 — فشار موئینه و Fault Seal](figures/FS06_capillary_pressure_fault_seal.svg).
+- وضعیت: فایل در شاخه توسعه ایجاد شده؛ parser XML و رندر تصویری هنوز انجام نشده است. منحنی‌ها شماتیک‌اند.
