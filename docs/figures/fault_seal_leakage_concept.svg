@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d">
+<title id="t">Fault seal and leakage pressure comparison</title><desc id="d">Conceptual reservoir, fault gouge, capillary entry pressure and buoyancy pressure comparison.</desc>
+<defs><pattern id="res" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#f1d08b"/><circle cx="4" cy="4" r="1.4" fill="#98713a"/></pattern></defs>
+<rect width="1200" height="680" fill="#fbfcfe"/><text x="600" y="48" text-anchor="middle" font-family="Arial" font-size="30" font-weight="bold" fill="#20354a">FAULT SEAL / LEAKAGE — CONCEPTUAL MODEL</text>
+<path d="M80 190H1120V300H80Z" fill="#a8bdca" stroke="#536f82" stroke-width="3"/><path d="M80 300H1120V470H80Z" fill="url(#res)" stroke="#98713a" stroke-width="3"/><path d="M80 470H1120V570H80Z" fill="#9db8ce" stroke="#52758f" stroke-width="3"/>
+<path d="M560 170 L690 590 L750 590 L620 170Z" fill="#8d8d8d" stroke="#454545" stroke-width="3"/><path d="M588 235 L700 535" stroke="#e8e8e8" stroke-width="4" stroke-dasharray="9 10"/>
+<text x="250" y="390" font-family="Arial" font-size="25" fill="#49391e">Reservoir</text><text x="870" y="390" font-family="Arial" font-size="25" fill="#49391e">Reservoir</text><text x="690" y="150" font-family="Arial" font-size="20" fill="#454545">Fault gouge / damage zone</text>
+<path d="M390 430 C420 360 450 360 480 430" fill="none" stroke="#2878b8" stroke-width="7"/><path d="M466 414 L482 432 L487 407" fill="none" stroke="#2878b8" stroke-width="5"/><text x="300" y="345" font-family="Arial" font-size="20" fill="#1e6093">Buoyancy drive</text>
+<path d="M830 435 C860 365 890 365 920 435" fill="none" stroke="#b53d36" stroke-width="7" stroke-dasharray="12 8"/><path d="M906 419 L922 437 L927 412" fill="none" stroke="#b53d36" stroke-width="5"/><text x="855" y="345" font-family="Arial" font-size="20" fill="#a12f2a">Potential leakage path</text>
+<rect x="105" y="595" width="450" height="52" rx="10" fill="#e7f2e9" stroke="#4f8a5b"/><text x="330" y="628" text-anchor="middle" font-family="Arial" font-size="20" fill="#285b34">Seal tendency: P_entry,fault &gt; P_buoyancy</text>
+<rect x="645" y="595" width="450" height="52" rx="10" fill="#f9e9e7" stroke="#b85b52"/><text x="870" y="628" text-anchor="middle" font-family="Arial" font-size="20" fill="#8b302b">Leak tendency: P_entry,fault ≤ P_buoyancy</text>
+</svg>
