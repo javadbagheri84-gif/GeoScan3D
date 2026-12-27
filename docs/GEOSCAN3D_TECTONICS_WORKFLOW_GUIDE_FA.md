@@ -180,3 +180,7 @@ Fault Seal، مکانیک بازفعال‌شدن، ریسک عملیاتی و P
 
 ## کنترل هندسه پیش از تحلیل Fault Seal
 پیش از محاسبه juxtaposition یا شاخص‌های shale gouge، راهنمای QA دوبعدی و سه‌بعدی در [راهنمای آغازین گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md)، بخش ۱۱ اجرا شود. شکل‌های آموزشی: [QA مقطع 2D](figures/FS01_fault_geometry_QA_2D.svg) و [QA سطح 3D](figures/FS02_fault_surface_topology_QA_3D.svg). این شکل‌ها شماتیک‌اند و معیارهای پذیرش باید با مقیاس و کیفیت داده پروژه تعیین شوند.
+
+
+## تحلیل تماس چینه‌ای در امتداد گسل
+پس از QA هندسه، پنل Allan/Juxtaposition را طبق بخش ۱۲ [راهنمای آغازین گزارش Fault Seal](GEOSCAN3D_FAULT_SEAL_REPORT_GUIDE_FA.md) بسازید. [شکل FS03](figures/FS03_fault_juxtaposition_allan.svg) منطق مقایسه واحدهای دو سوی گسل را نشان می‌دهد. تماس Sand–Shale یا Shale–Shale به‌تنهایی اثبات seal نیست و باید با شواهد مستقل ارزیابی شود.
