@@ -90,28 +90,139 @@ jobs:
             printf '\n\n---\n\n# پیوست دامنه، معماری و معیارهای پذیرش\n\n'
             cat docs/TECTONICS_FAULT_RISK_REQUIREMENTS_FA.md
           } > build/guides/Volume2_Practical_FA.md
-          # Point the four Volume 2 figures at the PNGs generated above.
+          # Point existing Volume 2 figure references at the PNGs generated above.
           sed -i 's/\.svg)/.png)/g' build/guides/Volume2_Practical_FA.md
-          # Volume 1 had no figure references; add a curated scientific figure appendix.
+          # Add nine additional practical figures, bringing Volume 2 to 13 figures total.
+          cat >> build/guides/Volume2_Practical_FA.md <<'FIGURES'
+
+          ---
+
+          # اطلس تصویری جلد دوم — گردش‌کار عملی تحلیل ریسک گسل
+
+          این شکل‌ها شماتیک‌های آموزشی تألیفی/بازطراحی‌شده GeoScan3D هستند. آن‌ها را نباید خروجی واقعی نرم‌افزار، نقشه یک میدان یا تصویر مستقیم مقاله تلقی کرد. هر شکل، منبع علمی مفهوم و محدودیت تفسیر خود را دارد.
+
+          ![شکل ۲-۵. کنترل هندسه دوبعدی گسل، سازگاری خطوط و کنترل کیفیت مقطع](figures/FS01_fault_geometry_QA_2D.png)
+
+          *منبع مفهوم: Fossen (2016)؛ اصول کنترل هندسه ساختاری.*
+
+          ![شکل ۲-۶. توپولوژی سطح گسل سه‌بعدی و کنترل پیوستگی قطعات](figures/FS02_fault_surface_topology_QA_3D.png)
+
+          *منبع مفهوم: Fossen (2016)؛ چارچوب هندسی سطح گسل.*
+
+          ![شکل ۲-۷. نقشه تماس چینه‌ای روی سطح گسل و روابط juxtaposition](figures/FS03_fault_juxtaposition_allan.png)
+
+          *منبع مفهوم: Allan (1989)؛ Yielding, Freeman, and Needham (1997).*
+
+          ![شکل ۲-۸. گردش‌کار محاسبه SGR از ستون چینه‌ای و داده Gamma Ray](figures/FS04_GR_Vshale_SGR_workflow.png)
+
+          *منبع مفهوم: Yielding, Freeman, and Needham (1997, 2002).*
+
+          ![شکل ۲-۹. سازوکارهای آب‌بندی و نشت: تماس لیتولوژیکی، smear، gouge و شکستگی](figures/FS05_fault_seal_leak_mechanisms.png)
+
+          *منبع مفهوم: Caine et al. (1996)؛ Yielding et al. (1997).*
+
+          ![شکل ۲-۱۰. فشار ورود موئینه و ظرفیت نگهداشت ستون سیال در گسل](figures/FS06_capillary_pressure_fault_seal.png)
+
+          *منبع مفهوم: Leverett (1941)؛ Schowalter (1979)؛ Yielding et al. (2002).*
+
+          ![شکل ۲-۱۱. گردش‌کار انتشار عدم‌قطعیت در ارزیابی آب‌بندی با روش مونت‌کارلو](figures/FS07_fault_seal_monte_carlo_workflow.png)
+
+          *منبع روش: Saltelli et al. (2008)؛ کاربرد در چارچوب Fault Seal تألیفی GeoScan3D.*
+
+          ![شکل ۲-۱۲. توزیع فراوانی مقادیر SGR در نمونه‌ها یا قطعات سطح گسل](figures/FS08_SGR_histogram.png)
+
+          *منبع مفهوم شاخص: Yielding, Freeman, and Needham (1997, 2002). نمودار نمونه مفهومی است و داده میدان واقعی نیست.*
+
+          ![شکل ۲-۱۳. تابع توزیع تجمعی تجربی SGR برای مقایسه سناریوها](figures/FS09_SGR_empirical_CDF.png)
+
+          *منبع مفهوم شاخص و کالیبراسیون: Yielding (2002). نمودار نمونه مفهومی است و داده میدان واقعی نیست.*
+
+          ## منابع علمی شکل‌های جلد دوم
+
+          1. Allan, U. S. (1989). Model for hydrocarbon migration and entrapment within faulted structures. *AAPG Bulletin*, 73, 803–811. https://doi.org/10.1306/44B4A271-170A-11D7-8645000102C1865D
+          2. Caine, J. S., Evans, J. P., & Forster, C. B. (1996). Fault zone architecture and permeability structure. *Geology*, 24(11), 1025–1028. https://doi.org/10.1130/0091-7613(1996)024<1025:FZAAPS>2.3.CO;2
+          3. Fossen, H. (2016). *Structural Geology*, 2nd ed. Cambridge University Press.
+          4. Leverett, M. C. (1941). Capillary behavior in porous solids. *Transactions of the AIME*, 142, 152–169.
+          5. Saltelli, A., et al. (2008). *Global Sensitivity Analysis: The Primer*. Wiley.
+          6. Schowalter, T. T. (1979). Mechanics of secondary hydrocarbon migration and entrapment. *AAPG Bulletin*, 63(5), 723–760.
+          7. Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative fault seal prediction. *AAPG Bulletin*, 81(6), 897–917. https://doi.org/10.1306/522B498D-1727-11D7-8645000102C1865D
+          8. Yielding, G. (2002). Shale Gouge Ratio — calibration by geohistory. *Norwegian Petroleum Society Special Publications*, 11, 1–15. https://doi.org/10.1016/S0928-8937(02)80003-0
+          FIGURES
+
+          # Add a full scientific illustration set to Volume 1 (13 figures).
           cat >> build/guides/Volume1_Scientific_FA.md <<'FIGURES'
 
           ---
 
-          # پیوست تصویری جلد اول — شکل‌های مفهومی زمین‌شناسی و تکتونیک
+          # اطلس تصویری جلد اول — مبانی زمین‌شناسی، ساختاری و سنگ‌شناسی
 
-          شکل‌های زیر شماتیک آموزشی‌اند و جایگزین داده صحرایی، مقطع واقعی، تصویر مغزه یا تحلیل اختصاصی منطقه نیستند.
+          همه شکل‌های این پیوست شماتیک آموزشی تألیفی/بازطراحی‌شده از سوی پروژه GeoScan3D هستند؛ عکس میدانی یا داده اندازه‌گیری‌شده نیستند. منابع زیر مبنای علمی مفهوم هر شکل‌اند و به معنی بازنشر مستقیم شکل ناشر نیستند.
 
-          ![نردبان مقیاس در زمین‌شناسی و تحلیل گسل](figures/geology_scale_ladder.png)
+          ![شکل ۱-۱. نردبان مقیاس از منفذ و دانه تا پهنه گسلی و ساختار منطقه‌ای](figures/geology_scale_ladder.png)
 
-          ![آناتومی گسل و مؤلفه‌های جنبشی](figures/fault_anatomy_kinematics.png)
+          *منبع مفهوم: چارچوب مقیاس‌بندی آموزشی GeoScan3D؛ شکل تألیفی.*
 
-          ![ریزساختار سنگ گسل و مسیرهای بالقوه جریان](figures/A04_fault_rock_microstructures.png)
+          ![شکل ۱-۲. آناتومی گسل، هسته گسل، زون آسیب و مؤلفه‌های جنبشی](figures/fault_anatomy_kinematics.png)
 
-          ![اجزای سنگ‌شناسی: دانه، ماتریکس، سیمان و فضای منفذی](figures/A01_grain_matrix_cement_thin_section.png)
+          *منبع مفهوم: Fossen (2016)؛ برای معماری هسته و زون آسیب، Caine et al. (1996).*
 
-          ![انواع منافذ و پیوستگی شبکه تخلخل](figures/A02_pore_types_connectivity.png)
+          ![شکل ۱-۳. ریزساختارهای سنگ گسل و مسیرهای بالقوه عبور سیال](figures/A04_fault_rock_microstructures.png)
 
-          ![ترشوندگی و مفهوم فشار ورود موئینه](figures/A05_wettability_capillary_pressure.png)
+          *منبع مفهوم: Sibson (1977)؛ Caine et al. (1996).*
+
+          ![شکل ۱-۴. تفکیک دانه اسکلتی، ماتریکس، سیمان و فضای منفذی در ماسه‌سنگ](figures/A01_grain_matrix_cement_thin_section.png)
+
+          *منبع مفهوم: Boggs (2009)؛ Tiab and Donaldson (2015).*
+
+          ![شکل ۱-۵. انواع تخلخل و تفاوت فضای منفذی متصل و منفرد](figures/A02_pore_types_connectivity.png)
+
+          *منبع مفهوم: Tiab and Donaldson (2015)؛ Dullien (1992).*
+
+          ![شکل ۱-۶. ارتباط تخلخل، گلوگاه منفذی و تراوایی مؤثر](figures/A03_porosity_permeability_throat.png)
+
+          *منبع مفهوم: Dullien (1992)؛ Tiab and Donaldson (2015).*
+
+          ![شکل ۱-۷. ترشوندگی، زاویه تماس و مفهوم فشار ورود موئینه](figures/A05_wettability_capillary_pressure.png)
+
+          *منبع مفهوم: Leverett (1941)؛ Schowalter (1979).*
+
+          ![شکل ۱-۸. توزیع اندازه گلوگاه‌های منفذی و اثر آن بر رفتار موئینه](figures/A06_pore_throat_size_distribution.png)
+
+          *منبع مفهوم: Dullien (1992)؛ Tiab and Donaldson (2015).*
+
+          ![شکل ۱-۹. منحنی مفهومی فشار موئینه در برابر اشباع سیال](figures/A07_capillary_pressure_curve.png)
+
+          *منبع مفهوم: Leverett (1941)؛ Tiab and Donaldson (2015).*
+
+          ![شکل ۱-۱۰. تحول فضای منفذی طی دیاژنز، فشردگی و سیمانی‌شدن](figures/A08_diagenesis_pore_evolution.png)
+
+          *منبع مفهوم: Boggs (2009).*
+
+          ![شکل ۱-۱۱. پوش شکست موهر–کولمب و تفسیر مفهومی تنش برشی و نرمال](figures/mohr_coulomb_fault_reactivation.png)
+
+          *منبع مفهوم: Jaeger, Cook, and Zimmerman (2007)؛ Zoback (2007).*
+
+          ![شکل ۱-۱۲. سلسله‌مراتب ارزیابی ریسک از داده تا پیامد و تصمیم](figures/fault_risk_hierarchy.png)
+
+          *منبع مفهوم: ISO 31000:2018؛ چارچوب مفهومی تألیفی GeoScan3D.*
+
+          ![شکل ۱-۱۳. گردش‌کار تبدیل داده زمین‌شناسی به مدل و خروجی قابل ردیابی](figures/geoscan_data_to_model_workflow.png)
+
+          *منبع مفهوم: گردش‌کار تألیفی GeoScan3D؛ اصول مستندسازی داده مکانی.*
+
+          ## منابع علمی شکل‌های جلد اول
+
+          1. Boggs, S. (2009). *Petrology of Sedimentary Rocks*, 2nd ed. Cambridge University Press.
+          2. Caine, J. S., Evans, J. P., & Forster, C. B. (1996). Fault zone architecture and permeability structure. *Geology*, 24(11), 1025–1028. https://doi.org/10.1130/0091-7613(1996)024<1025:FZAAPS>2.3.CO;2
+          3. Dullien, F. A. L. (1992). *Porous Media: Fluid Transport and Pore Structure*, 2nd ed. Academic Press.
+          4. Fossen, H. (2016). *Structural Geology*, 2nd ed. Cambridge University Press.
+          5. ISO (2018). *ISO 31000:2018 Risk management — Guidelines*.
+          6. Jaeger, J. C., Cook, N. G. W., & Zimmerman, R. W. (2007). *Fundamentals of Rock Mechanics*, 4th ed. Blackwell.
+          7. Leverett, M. C. (1941). Capillary behavior in porous solids. *Transactions of the AIME*, 142, 152–169.
+          8. Schowalter, T. T. (1979). Mechanics of secondary hydrocarbon migration and entrapment. *AAPG Bulletin*, 63(5), 723–760.
+          9. Sibson, R. H. (1977). Fault rocks and fault mechanisms. *Journal of the Geological Society*, 133, 191–213. https://doi.org/10.1144/gsjgs.133.3.0191
+          10. Tiab, D., & Donaldson, E. C. (2015). *Petrophysics: Theory and Practice of Measuring Reservoir Rock and Fluid Transport Properties*, 4th ed. Gulf Professional Publishing.
+          11. Zoback, M. D. (2007). *Reservoir Geomechanics*. Cambridge University Press.
           FIGURES
 
       - name: Generate Word and PDF for both volumes
