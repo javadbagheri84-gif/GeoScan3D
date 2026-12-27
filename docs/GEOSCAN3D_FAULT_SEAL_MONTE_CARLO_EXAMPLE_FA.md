@@ -19,7 +19,7 @@ SGR از Vshale، ضخامت لایه و throw مشتق می‌شود؛ بناب
 
 ## 4. روش و فرض‌ها
 ### 4-1. حفظ وابستگی ورودی‌های GR و throw
-برای سه متغیر throw، GRclean و GRshale از Gaussian copula استفاده شده است؛ انتخاب ساختار وابستگی باید مستند و با داده یا سناریوی قابل دفاع توجیه شود (IEAGHG, 2021). ماتریس هم‌بستگی متغیرهای نرمال نهفته به ترتیب ([throw,GRclean,GRshale]) چنین تعریف شد:
+برای سه متغیر throw، GRclean و GRshale از Gaussian copula استفاده شده است. در این مثال، ساختار وابستگی صرفاً یک فرض آموزشی است و با داده میدان کالیبره نشده است؛ بنابراین ارجاعی که آن را به‌عنوان روش تأییدشده برای این مدل معرفی کند درج نمی‌شود. ماتریس هم‌بستگی متغیرهای نرمال نهفته به ترتیب ([throw,GRclean,GRshale]) چنین تعریف شد:
 
 [
 R=egin{bmatrix}
@@ -158,12 +158,8 @@ for name, x in [("Pe",pe),("delta_rho",drho),("h",h)]:
 ## منابع و مراجع
 
 ### الف) منابع فارسی
-- موسوی، مهدی؛ فرهادی، علی؛ آذربخت، علیرضا؛ و زعفرانی، حمید. (۱۳۹۵). مطالعه تأثیر لحاظ عدم‌قطعیت‌های عمق رخدادها در نتایج تحلیل خطر لرزه‌ای احتمالاتی. *مجله مهندسی عمران شریف*، سال ۳۲، شماره ۲، صص. ۱۱۱–۱۱۸. [رکورد مقاله](https://www.magiran.com/paper/1603512). **دامنه استناد:** مثال کاربرد عمومی مونت‌کارلو در تحلیل عدم‌قطعیت؛ نه Fault Seal.
-- شفیعی، مجتبی؛ قهرمان، بیژن؛ و ثقفیان، بهرام. (۱۳۹۸). مروری بر مفاهیم مدل‌سازی هیدرولوژی: بخش دوم، مبانی تحلیل عدم‌قطعیت. *آب و توسعه پایدار*، سال ۶، شماره ۱ (پیاپی ۱۲)، صص. ۳۵–۴۰. [رکورد مقاله](https://www.magiran.com/paper/2056560). **دامنه استناد:** مفاهیم عمومی عدم‌قطعیت و واسنجی؛ نه کالیبراسیون زمین‌شناسی گسل.
+منبع فارسی مستقلاً در محاسبات و متن این مثال استفاده نشده است؛ از درج منابع عمومیِ صرفاً مرتبط خودداری شده است.
 
 ### ب) منابع لاتین
-- IEAGHG. (2021). *Towards Improved Guidelines for Cost Evaluation of Carbon Capture and Storage*. https://ieaghg.org/publications/2021-TR05%20White%20Paper%20Towards%20improved%20guidelines%20for%20cost%20evaluation%20of%20carbon%20capture%20and%20storage.pdf
-- Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative fault seal prediction. *AAPG Bulletin*. https://nuwiki.aapg.org/Shale_gouge_ratio
-- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. Geological Society of London. https://pubs.geoscienceworld.org/gsl/books/edited-volume/2287/chapter-standard/127760025/Integrated-Fault-Seal-Analysis-An-Introduction
-- Quantifying fault interpretation uncertainties and their impact on fault seal and seismic hazard analysis. (2024). *Journal of Structural Geology*. https://doi.org/10.1016/j.jsg.2024.105158. **نام نویسندگان و جلد/شماره/صفحات در ممیزی بعدی از صفحه ناشر تکمیل شود.**
-- Miocic, J. M., Johnson, G., & Bond, C. E. (2019). Uncertainty in fault seal parameters: implications for CO₂ column height retention and storage capacity in geological CO₂ storage projects. *Solid Earth, 10*(3), 951–967. https://doi.org/10.5194/se-10-951-2019.
+- Yielding, G., Freeman, B., & Needham, D. T. (1997). Quantitative fault seal prediction. *AAPG Bulletin, 81*(6), 897–917. https://doi.org/10.1306/522B49A5-1727-11D7-8645000102C1865D
+- Yielding, G., et al. (2020). Integrated Fault Seal Analysis: An Introduction. In S. Ogilvie, S. Dee, R. W. Wilson, & W. Bailey (Eds.), *Integrated Fault Seal Analysis* (Geological Society Special Publication 496). Geological Society of London. https://doi.org/10.1144/SP496-2020-1
