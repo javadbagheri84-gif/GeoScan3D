@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">3D Fault Surface and Topology Quality Control</title>
+<desc id="desc">Schematic oblique three-dimensional fault mesh with horizon intersections, normal direction, boundary edges, a mesh hole and quality-control gates.</desc>
+<defs>
+ <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#183b59"/></marker>
+ <pattern id="meshgrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c6d6e3" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="780" fill="#f7f9fc"/>
+<text x="48" y="52" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#162b43">3D FAULT SURFACE — TOPOLOGY & MESH QA</text>
+<text x="48" y="82" font-family="Arial,sans-serif" font-size="16" fill="#526579">SCHEMATIC MODEL • Inspect surface integrity before calculating juxtaposition or seal attributes</text>
+<rect x="48" y="112" width="800" height="610" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/>
+<path d="M120 275 L470 190 L780 300 L430 395Z" fill="#d7e8ef" stroke="#7195a9" stroke-width="2"/>
+<path d="M120 275 L430 395 L430 455 L120 335Z" fill="#bfd6e2" stroke="#7195a9" stroke-width="2"/>
+<path d="M430 395 L780 300 L780 360 L430 455Z" fill="#a8c7d7" stroke="#7195a9" stroke-width="2"/>
+<g stroke="#7195a9" stroke-width="1.5" fill="none">
+ <path d="M190 258L500 365 M260 241L570 347 M330 224L640 328 M400 207L710 310"/>
+ <path d="M195 298L545 213 M270 320L620 232 M345 340L695 252"/>
+</g>
+<path d="M250 180 L565 120 L760 210 L445 275Z" fill="#e9d8a6" fill-opacity=".72" stroke="#a58a4d" stroke-width="2"/>
+<path d="M250 180 L445 275 L445 305 L250 210Z" fill="#e0c989" fill-opacity=".8" stroke="#a58a4d" stroke-width="1.5"/>
+<text x="565" y="142" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#80662c">HORIZON SURFACE H1</text>
+<path d="M310 470 L600 380 L755 465 L465 565Z" fill="#d8c9bf" fill-opacity=".65" stroke="#967b6d" stroke-width="2"/>
+<text x="570" y="550" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#705344">HORIZON SURFACE H2</text>
+<path d="M180 350 L390 250 L620 345 L410 485Z" fill="#3c8eb5" fill-opacity=".55" stroke="#155b80" stroke-width="3"/>
+<g stroke="#155b80" stroke-width="1.5" fill="none">
+ <path d="M180 350L410 485L620 345 M250 317L480 452L550 312 M320 283L550 418L480 278 M390 250L620 385"/>
+ <path d="M180 350L390 250 M255 397L465 297 M330 441L540 341 M410 485L620 385"/>
+</g>
+<path d="M405 350 L430 365 L452 350 L430 335Z" fill="#fff" stroke="#b42318" stroke-width="3"/>
+<path d="M440 340L535 245" stroke="#b42318" stroke-width="3"/>
+<text x="540" y="238" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#b42318">MESH HOLE / NON-MANIFOLD?</text>
+<path d="M180 350L155 320 M620 345L650 320 M410 485L390 520" stroke="#b42318" stroke-width="4"/>
+<text x="95" y="310" font-family="Arial,sans-serif" font-size="14" fill="#b42318">Open boundary</text>
+<path d="M510 415L570 455" stroke="#183b59" stroke-width="4" marker-end="url(#arr)"/>
+<text x="575" y="470" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#183b59">Surface normal</text>
+<path d="M430 365L455 390" stroke="#b42318" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="65" y="660" font-family="Arial,sans-serif" font-size="14" fill="#526579">Inspect intersections with horizons; confirm they are geometrically plausible and consistently attributed.</text>
+<rect x="875" y="112" width="278" height="610" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/>
+<text x="900" y="150" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#162b43">3D QC GATES</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#263b53">
+ <circle cx="900" cy="192" r="7" fill="#159455"/><text x="918" y="198">CRS, XYZ units, vertical datum</text>
+ <circle cx="900" cy="235" r="7" fill="#159455"/><text x="918" y="241">Mesh orientation / normals</text>
+ <circle cx="900" cy="278" r="7" fill="#d97706"/><text x="918" y="284">Manifoldness / self-intersection</text>
+ <circle cx="900" cy="321" r="7" fill="#d97706"/><text x="918" y="327">Holes / open edges / patches</text>
+ <circle cx="900" cy="364" r="7" fill="#159455"/><text x="918" y="370">Horizon intersections</text>
+ <circle cx="900" cy="407" r="7" fill="#159455"/><text x="918" y="413">Segment connectivity / IDs</text>
+ <circle cx="900" cy="450" r="7" fill="#d97706"/><text x="918" y="456">Resolution / triangle quality</text>
+ <circle cx="900" cy="493" r="7" fill="#159455"/><text x="918" y="499">Cross-section tie checks</text>
+</g>
+<path d="M895 525H1130" stroke="#d7dee7" stroke-width="2"/>
+<text x="900" y="560" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#b42318">HOLD ANALYSIS if:</text>
+<text x="900" y="588" font-family="Arial,sans-serif" font-size="13" fill="#526579">• CRS / units are undefined</text>
+<text x="900" y="612" font-family="Arial,sans-serif" font-size="13" fill="#526579">• critical holes or self-crossings</text>
+<text x="900" y="636" font-family="Arial,sans-serif" font-size="13" fill="#526579">• disconnected segments are merged</text>
+<text x="900" y="660" font-family="Arial,sans-serif" font-size="13" fill="#526579">• normal direction is inconsistent</text>
+<text x="900" y="695" font-family="Arial,sans-serif" font-size="12" fill="#7b8794">Define tolerances per model scale.</text>
+<text x="48" y="752" font-family="Arial,sans-serif" font-size="14" fill="#526579">Conceptual illustration only. The mesh defect is intentionally exaggerated for teaching.</text>
+</svg>
