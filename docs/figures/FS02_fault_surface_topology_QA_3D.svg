@@ -6,7 +6,7 @@
  <pattern id="meshgrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#c6d6e3" stroke-width="1"/></pattern>
 </defs>
 <rect width="1200" height="780" fill="#f7f9fc"/>
-<text x="48" y="52" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#162b43">3D FAULT SURFACE — TOPOLOGY & MESH QA</text>
+<text x="48" y="52" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#162b43">3D FAULT SURFACE — TOPOLOGY &amp; MESH QA</text>
 <text x="48" y="82" font-family="Arial,sans-serif" font-size="16" fill="#526579">SCHEMATIC MODEL • Inspect surface integrity before calculating juxtaposition or seal attributes</text>
 <rect x="48" y="112" width="800" height="610" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/>
 <path d="M120 275 L470 190 L780 300 L430 395Z" fill="#d7e8ef" stroke="#7195a9" stroke-width="2"/>
