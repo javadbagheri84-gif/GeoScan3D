@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" role="img" aria-labelledby="title desc">
+<title id="title">Fault Seal and Leakage Mechanisms Comparison</title>
+<desc id="desc">Six schematic panels compare clay smear, shale gouge and cataclasis, cementation, capillary membrane seal, damage-zone conduit leakage, and reactivation-related leakage. Each panel shows conceptual texture and a key diagnostic.</desc>
+<rect width="1400" height="920" fill="#f7f9fc"/>
+<text x="48" y="52" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#162b43">FAULT SEAL / LEAKAGE — MECHANISM COMPARISON</text>
+<text x="48" y="84" font-family="Arial,sans-serif" font-size="16" fill="#526579">CONCEPTUAL SCHEMATICS • Actual behaviour depends on lithology, burial, stress, fluids, geometry and time</text>
+<defs><marker id="flow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#087e8b"/></marker><marker id="leak" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#b42318"/></marker></defs>
+<g font-family="Arial,sans-serif">
+<!-- panel template -->
+<g transform="translate(48 120)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">1. CLAY / SHALE SMEAR</text>
+<rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/>
+<rect x="28" y="150" width="150" height="32" fill="#8da9b7"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/><path d="M190 125Q204 150 215 174Q226 202 235 220" fill="none" stroke="#71808a" stroke-width="14" stroke-linecap="round"/>
+<path d="M70 90V130" stroke="#087e8b" stroke-width="3" marker-end="url(#flow)"/><path d="M275 105V140" stroke="#b42318" stroke-width="3" marker-end="url(#leak)"/>
+<text x="20" y="300" font-size="14" fill="#263b53">Source mudstone is dragged / sheared</text><text x="20" y="322" font-size="14" fill="#526579">Key test: smear continuity & thickness</text></g>
+<g transform="translate(495 120)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">2. GOUGE / CATACLASIS</text>
+<rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/>
+<path d="M185 90L225 240" stroke="#b08b5b" stroke-width="26" stroke-dasharray="3 7"/><g fill="#816c58"><circle cx="197" cy="112" r="5"/><circle cx="209" cy="148" r="4"/><circle cx="202" cy="185" r="6"/><circle cx="218" cy="215" r="4"/></g>
+<path d="M65 95L135 130M135 95L65 130" stroke="#087e8b" stroke-width="3"/>
+<text x="20" y="300" font-size="14" fill="#263b53">Grain crushing / mixing reduces pore throats</text><text x="20" y="322" font-size="14" fill="#526579">Key test: core texture, porosity, permeability</text></g>
+<g transform="translate(942 120)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">3. CEMENTATION / DIAGENESIS</text>
+<rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/>
+<path d="M190 90L220 245" stroke="#55a6a6" stroke-width="18" stroke-linecap="round"/><g fill="#e7f2ef" stroke="#3b7c78" stroke-width="2"><circle cx="200" cy="125" r="8"/><circle cx="208" cy="165" r="9"/><circle cx="214" cy="205" r="8"/></g>
+<path d="M70 160H145" stroke="#087e8b" stroke-width="3" marker-end="url(#flow)"/>
+<text x="20" y="300" font-size="14" fill="#263b53">Mineral fill may occlude fractures / pores</text><text x="20" y="322" font-size="14" fill="#526579">Key test: petrography, CL, isotopes, cement timing</text></g>
+<g transform="translate(48 500)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">4. CAPILLARY / MEMBRANE SEAL</text>
+<rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/><path d="M193 100L218 245" stroke="#8da9b7" stroke-width="24"/>
+<g fill="#087e8b"><circle cx="140" cy="110" r="7"/><circle cx="150" cy="145" r="7"/><circle cx="160" cy="180" r="7"/></g><path d="M145 190L145 225" stroke="#b42318" stroke-width="3" marker-end="url(#leak)"/>
+<text x="20" y="300" font-size="14" fill="#263b53">Non-wetting phase must exceed entry pressure</text><text x="20" y="322" font-size="14" fill="#526579">Key test: Pc, wettability, fluid pair, column height</text></g>
+<g transform="translate(495 500)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">5. DAMAGE-ZONE CONDUIT</text>
+<rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/>
+<g stroke="#b42318" stroke-width="4" fill="none"><path d="M150 80L195 135L165 180L220 235"/><path d="M245 80L205 135L250 185L210 240"/><path d="M120 210L165 170L195 190"/></g>
+<path d="M200 240V100" stroke="#087e8b" stroke-width="4" marker-end="url(#flow)"/>
+<text x="20" y="300" font-size="14" fill="#263b53">Linked fractures / splays may transmit fluids</text><text x="20" y="322" font-size="14" fill="#526579">Key test: fracture connectivity, aperture, stress</text></g>
+<g transform="translate(942 500)"><rect width="410" height="340" rx="12" fill="#fff" stroke="#9aaabd" stroke-width="2"/><text x="20" y="34" font-size="20" font-weight="700" fill="#162b43">6. REACTIVATION / BREACH</text>
+<rect x="28" y="72" width="150" height="200" fill="#e5c987"/><rect x="232" y="72" width="150" height="200" fill="#e5c987"/><path d="M178 72L232 272" stroke="#a12b24" stroke-width="8"/><path d="M200 170L225 190L195 210L225 230" fill="none" stroke="#b42318" stroke-width="7"/>
+<path d="M210 250L210 100" stroke="#b42318" stroke-width="4" marker-end="url(#leak)"/>
+<path d="M80 105L145 105M80 235L145 235" stroke="#183b59" stroke-width="3"/>
+<text x="20" y="300" font-size="14" fill="#263b53">Slip / dilation may reopen connected pathways</text><text x="20" y="322" font-size="14" fill="#526579">Key test: stress, pore pressure, friction, slip tendency</text></g>
+</g>
+<text x="48" y="885" font-family="Arial,sans-serif" font-size="14" fill="#526579">A fault may combine several mechanisms and vary along strike, dip and through geological time. Conceptual drawing, not measured core or field data.</text>
+</svg>
