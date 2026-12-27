@@ -23,10 +23,15 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install SVG validation and rendering tools
+      - name: Install SVG validation, rendering tools and Persian fonts
         run: |
+          sudo apt-get update
+          sudo apt-get install -y fontconfig fonts-noto-core fonts-noto-extra
+          fc-cache -f
           python -m pip install --upgrade pip
           python -m pip install lxml cairosvg
+          echo "Persian-capable fonts:"
+          fc-list :lang=fa family | sort -u | head -20
 
       - name: Parse, audit and render all educational SVGs
         run: |
